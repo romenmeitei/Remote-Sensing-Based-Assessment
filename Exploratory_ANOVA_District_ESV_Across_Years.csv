@@ -1,0 +1,2 @@
+analysis,n_districts,n_years,F_statistic,p_value,note
+One-way ANOVA across years using district ESV values,9,5,0.7026968506379018,0.594749220469226,Exploratory only; repeated-measures structure not fully modelled.

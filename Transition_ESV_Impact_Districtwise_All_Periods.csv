@@ -1,0 +1,1236 @@
+period,district,from_code,to_code,from_class,to_class,transition,area_km2,coeff_from_USD_ha_yr,coeff_to_USD_ha_yr,delta_coeff_USD_ha_yr,ESV_impact_million_USD_yr
+1990-2000,East Imphal,1,1,Forestland,Forestland,Forestland → Forestland,60.22683986666664,1599.92,1599.92,0.0,0.0
+1990-2000,East Imphal,1,2,Forestland,Cropland,Forestland → Cropland,0.16952580277267157,1599.92,449.48,-1150.44,-0.01950292645417923
+1990-2000,East Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,0.47913918662683824,1599.92,663.98,-935.94,-0.0448445530331523
+1990-2000,East Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.16947098828125,1599.92,79.09,-1520.8300000000002,-0.025773656310777347
+1990-2000,East Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.050764911534926474,1599.92,2580.23,980.31,0.004976535042680377
+1990-2000,East Imphal,1,8,Forestland,Wetland,Forestland → Wetland,0.17507804825367648,1599.92,3116.19,1516.27,0.026546559222560204
+1990-2000,East Imphal,2,1,Cropland,Forestland,Cropland → Forestland,10.841007466038608,449.48,1599.92,1150.44,1.2471928629229458
+1990-2000,East Imphal,2,2,Cropland,Cropland,Cropland → Cropland,67.97774235346202,449.48,449.48,0.0,0.0
+1990-2000,East Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,19.887876116544128,449.48,663.98,214.5,0.4265949426998715
+1990-2000,East Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.4881283083639705,449.48,79.09,-370.39,-0.0551187844134931
+1990-2000,East Imphal,2,8,Cropland,Wetland,Cropland → Wetland,12.155353895220582,449.48,3116.19,2666.71,3.2414803785923683
+1990-2000,East Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,2.8081355109834556,663.98,1599.92,935.94,0.2628246350149856
+1990-2000,East Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.05651464453125,663.98,449.48,-214.5,-0.0012122391251953124
+1990-2000,East Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,16.889149328339464,663.98,663.98,0.0,0.0
+1990-2000,East Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.05638312890625,663.98,79.09,-584.89,-0.0032977928265976566
+1990-2000,East Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,2.675208903416054,79.09,1599.92,1520.8300000000002,0.40685379565822377
+1990-2000,East Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,179.5590664907793,79.09,449.48,370.39,6.650688263751975
+1990-2000,East Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,46.52711844843739,79.09,663.98,584.89,2.721324630930655
+1990-2000,East Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,121.36116788794467,79.09,79.09,0.0,0.0
+1990-2000,East Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.1379447627297794,79.09,2580.23,2501.14,0.03450191638539604
+1990-2000,East Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,1.4831290660692402,79.09,3116.19,3037.1,0.450441128655889
+1990-2000,East Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.452136046875,2580.23,1599.92,-980.31,-0.04432334881120312
+1990-2000,East Imphal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.1837377991115196,2580.23,449.48,-2130.75,-0.039149931545687036
+1990-2000,East Imphal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.112893125,2580.23,663.98,-1916.25,-0.021633145078125
+1990-2000,East Imphal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.09839957823223039,2580.23,2580.23,0.0,0.0
+1990-2000,East Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.05655550390625,2580.23,3116.19,535.96,0.003031148787359375
+1990-2000,East Imphal,8,1,Wetland,Forestland,Wetland → Forestland,20.60834254149816,3116.19,1599.92,-1516.27,-3.1247811545397415
+1990-2000,East Imphal,8,2,Wetland,Cropland,Wetland → Cropland,11.899960189736522,3116.19,449.48,-2666.71,-3.173374283757228
+1990-2000,East Imphal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.0565136484375,3116.19,663.98,-2452.21,-0.013858333383492186
+1990-2000,East Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.6509326114276962,3116.19,79.09,-3037.1,-0.1976947434167056
+1990-2000,East Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.13863680401348039,3116.19,2580.23,-535.96,-0.007430378147906495
+1990-2000,East Imphal,8,8,Wetland,Wetland,Wetland → Wetland,18.52638197408087,3116.19,3116.19,0.0,0.0
+1990-2000,West Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.058119327496936275,1599.92,79.09,-1520.8300000000002,-0.008838961683716562
+1990-2000,West Imphal,1,8,Forestland,Wetland,Forestland → Wetland,0.12112100234375,1599.92,3116.19,1516.27,0.018365214222375782
+1990-2000,West Imphal,2,1,Cropland,Forestland,Cropland → Forestland,0.112754140625,449.48,1599.92,1150.44,0.0129716873540625
+1990-2000,West Imphal,2,2,Cropland,Cropland,Cropland → Cropland,16.95317739411765,449.48,449.48,0.0,0.0
+1990-2000,West Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,4.228130423820466,449.48,663.98,214.5,0.090693397590949
+1990-2000,West Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,4.085010169102328,449.48,79.09,-370.39,-0.15130469165338112
+1990-2000,West Imphal,2,8,Cropland,Wetland,Cropland → Wetland,1.024070239276961,449.48,3116.19,2666.71,0.27308983477822646
+1990-2000,West Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,2.3937070748008575,663.98,1599.92,935.94,0.22403661995891147
+1990-2000,West Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.1127783671875,663.98,449.48,-214.5,-0.002419095976171875
+1990-2000,West Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,11.672716526685063,663.98,663.98,0.0,0.0
+1990-2000,West Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.2255264609375,79.09,1599.92,1520.8300000000002,0.034298740758757815
+1990-2000,West Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,101.85665873287351,79.09,449.48,370.39,3.772668782806902
+1990-2000,West Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,22.508685908149484,79.09,663.98,584.89,1.316510530081755
+1990-2000,West Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,291.14462823017504,79.09,79.09,0.0,0.0
+1990-2000,West Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.2617843280637255,79.09,2580.23,2501.14,0.06547592542933063
+1990-2000,West Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,3.2057051657935034,79.09,3116.19,3037.1,0.9736047159031449
+1990-2000,West Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.11273898828125001,2580.23,1599.92,-980.31,-0.011051915760199219
+1990-2000,West Imphal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.16965059375,2580.23,449.48,-2130.75,-0.03614830026328125
+1990-2000,West Imphal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,1.0714076953125002,2580.23,663.98,-1916.25,-0.20530849961425787
+1990-2000,West Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,1.9063929322457107,2580.23,79.09,-2501.14,-0.4768155618557037
+1990-2000,West Imphal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.112754140625,2580.23,2580.23,0.0,0.0
+1990-2000,West Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.4526111299785539,2580.23,3116.19,535.96,0.024258146122330577
+1990-2000,West Imphal,8,2,Wetland,Cropland,Wetland → Cropland,4.654657551822915,3116.19,449.48,-2666.71,-1.2412621840021685
+1990-2000,West Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,7.589120438388482,3116.19,79.09,-3037.1,-2.304891768342966
+1990-2000,West Imphal,8,8,Wetland,Wetland,Wetland → Wetland,11.902317521920937,3116.19,3116.19,0.0,0.0
+1990-2000,Bishnupur,1,2,Forestland,Cropland,Forestland → Cropland,3.557833407322303,1599.92,449.48,-1150.44,-0.40930738651198706
+1990-2000,Bishnupur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,3.847673991789217,1599.92,79.09,-1520.8300000000002,-0.5851658036932795
+1990-2000,Bishnupur,1,8,Forestland,Wetland,Forestland → Wetland,0.27463517239583335,1599.92,3116.19,1516.27,0.04164210728486302
+1990-2000,Bishnupur,2,2,Cropland,Cropland,Cropland → Cropland,31.782871976409297,449.48,449.48,0.0,0.0
+1990-2000,Bishnupur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,1.8353223357996324,449.48,663.98,214.5,0.03936766410290212
+1990-2000,Bishnupur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,12.431994831510421,449.48,79.09,-370.39,-0.4604686565643145
+1990-2000,Bishnupur,2,8,Cropland,Wetland,Cropland → Wetland,0.4466919576746323,449.48,3116.19,2666.71,0.11911979104505187
+1990-2000,Bishnupur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.03926859149816177,663.98,449.48,-214.5,-0.0008423112876355699
+1990-2000,Bishnupur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.34176542775735297,663.98,663.98,0.0,0.0
+1990-2000,Bishnupur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,81.1686461439032,79.09,449.48,370.39,3.0064054845240307
+1990-2000,Bishnupur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,4.289278468321079,79.09,663.98,584.89,0.25087560833363154
+1990-2000,Bishnupur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,150.65236396614588,79.09,79.09,0.0,0.0
+1990-2000,Bishnupur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,2.2275819922487745,79.09,2580.23,2501.14,0.5571494424093099
+1990-2000,Bishnupur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,8.740186929319853,79.09,3116.19,3037.1,2.6544821723037324
+1990-2000,Bishnupur,6,2,Water bodies,Cropland,Water bodies → Cropland,7.3348885647671604,2580.23,449.48,-2130.75,-1.5628813809377626
+1990-2000,Bishnupur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,10.482944858685665,2580.23,79.09,-2501.14,-2.621931270385306
+1990-2000,Bishnupur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,26.715099507812468,2580.23,2580.23,0.0,0.0
+1990-2000,Bishnupur,6,8,Water bodies,Wetland,Water bodies → Wetland,32.092049159083864,2580.23,3116.19,535.96,1.720005466730259
+1990-2000,Bishnupur,8,2,Wetland,Cropland,Wetland → Cropland,19.398881784129912,3116.19,449.48,-2666.71,-5.173119204255707
+1990-2000,Bishnupur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,33.79112554773283,3116.19,79.09,-3037.1,-10.262702740101938
+1990-2000,Bishnupur,8,6,Wetland,Water bodies,Wetland → Water bodies,7.302267339843751,3116.19,2580.23,-535.96,-0.3913723203462657
+1990-2000,Bishnupur,8,8,Wetland,Wetland,Wetland → Wetland,26.296932677879912,3116.19,3116.19,0.0,0.0
+1990-2000,Chandel,1,1,Forestland,Forestland,Forestland → Forestland,824.3469309052707,1599.92,1599.92,0.0,0.0
+1990-2000,Chandel,1,2,Forestland,Cropland,Forestland → Cropland,1.1366117929687503,1599.92,449.48,-1150.44,-0.1307603671102969
+1990-2000,Chandel,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,52.977808084895834,1599.92,663.98,-935.94,-4.958404969897741
+1990-2000,Chandel,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.05678981640625,1599.92,79.09,-1520.8300000000002,-0.00863676564851172
+1990-2000,Chandel,1,6,Forestland,Water bodies,Forestland → Water bodies,0.0566219609375,1599.92,2580.23,980.31,0.005550707452664063
+1990-2000,Chandel,1,8,Forestland,Wetland,Forestland → Wetland,0.05667031640625,1599.92,3116.19,1516.27,0.008592750065730468
+1990-2000,Chandel,2,1,Cropland,Forestland,Cropland → Forestland,103.20987286697297,449.48,1599.92,1150.44,11.873676614108039
+1990-2000,Chandel,2,2,Cropland,Cropland,Cropland → Cropland,44.50122238200062,449.48,449.48,0.0,0.0
+1990-2000,Chandel,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,96.51261898685654,449.48,663.98,214.5,2.0701956772680727
+1990-2000,Chandel,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.5036803974264705,449.48,79.09,-370.39,-0.05569481824027904
+1990-2000,Chandel,2,8,Cropland,Wetland,Cropland → Wetland,8.047841789644608,449.48,3116.19,2666.71,2.1461260178863175
+1990-2000,Chandel,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1048.2919670239437,663.98,1599.92,935.94,98.113838361639
+1990-2000,Chandel,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.7370922890625,663.98,449.48,-214.5,-0.015810629600390626
+1990-2000,Chandel,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,494.7802691154419,663.98,663.98,0.0,0.0
+1990-2000,Chandel,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.28364328125000005,663.98,79.09,-584.89,-0.01659001187703125
+1990-2000,Chandel,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.05413219949448529,663.98,3116.19,2452.21,0.01327435209223718
+1990-2000,Chandel,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,124.67945425105714,79.09,1599.92,1520.8300000000002,18.961625440863525
+1990-2000,Chandel,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,47.17910692685353,79.09,449.48,370.39,1.7474669414637278
+1990-2000,Chandel,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,226.82574081940825,79.09,663.98,584.89,13.266810754786368
+1990-2000,Chandel,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,48.477842284620095,79.09,79.09,0.0,0.0
+1990-2000,Chandel,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.11324886328125,79.09,2580.23,2501.14,0.028325126190726562
+1990-2000,Chandel,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.6420112504748774,79.09,3116.19,3037.1,0.194985236881725
+1990-2000,Chandel,6,1,Water bodies,Forestland,Water bodies → Forestland,23.27729223541667,2580.23,1599.92,-980.31,-2.2818962351301315
+1990-2000,Chandel,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.34067304742647064,2580.23,663.98,-1916.25,-0.06528147271309745
+1990-2000,Chandel,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.11324886328125,2580.23,79.09,-2501.14,-0.028325126190726562
+1990-2000,Chandel,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.1132458984375,2580.23,2580.23,0.0,0.0
+1990-2000,Chandel,8,1,Wetland,Forestland,Wetland → Forestland,42.61587031871935,3116.19,1599.92,-1516.27,-6.46171656881646
+1990-2000,Chandel,8,2,Wetland,Cropland,Wetland → Cropland,1.0690833347120097,3116.19,449.48,-2666.71,-0.2850935219509863
+1990-2000,Chandel,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,1.2646359674938725,3116.19,663.98,-2452.21,-0.3101152965848149
+1990-2000,Chandel,8,8,Wetland,Wetland,Wetland → Wetland,2.2597275273590687,3116.19,3116.19,0.0,0.0
+1990-2000,Churachandpur,1,1,Forestland,Forestland,Forestland → Forestland,1673.1265890072946,1599.92,1599.92,0.0,0.0
+1990-2000,Churachandpur,1,2,Forestland,Cropland,Forestland → Cropland,5.896424579212622,1599.92,449.48,-1150.44,-0.678348269290937
+1990-2000,Churachandpur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,86.4276002075674,1599.92,663.98,-935.94,-8.089104813827063
+1990-2000,Churachandpur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,14.364370963756125,1599.92,79.09,-1520.8300000000002,-2.1845766292809228
+1990-2000,Churachandpur,1,6,Forestland,Water bodies,Forestland → Water bodies,1.5058828220281864,1599.92,2580.23,980.31,0.14762319892624515
+1990-2000,Churachandpur,1,8,Forestland,Wetland,Forestland → Wetland,2.332008443397672,1599.92,3116.19,1516.27,0.3535954442470588
+1990-2000,Churachandpur,2,1,Cropland,Forestland,Cropland → Forestland,47.642680094163616,449.48,1599.92,1150.44,5.481004488752959
+1990-2000,Churachandpur,2,2,Cropland,Cropland,Cropland → Cropland,84.63313503072914,449.48,449.48,0.0,0.0
+1990-2000,Churachandpur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,172.31960136547198,449.48,663.98,214.5,3.6962554492893736
+1990-2000,Churachandpur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,4.0427357135569855,449.48,79.09,-370.39,-0.1497388880944372
+1990-2000,Churachandpur,2,6,Cropland,Water bodies,Cropland → Water bodies,0.01177349699754902,449.48,2580.23,2130.75,0.002508637872752758
+1990-2000,Churachandpur,2,8,Cropland,Wetland,Cropland → Wetland,7.41584508158701,449.48,3116.19,2666.71,1.9775908237518895
+1990-2000,Churachandpur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1265.482546780731,663.98,1599.92,935.94,118.44157348339574
+1990-2000,Churachandpur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,3.2051830417892155,663.98,449.48,-214.5,-0.06875117624637868
+1990-2000,Churachandpur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,815.8935983710643,663.98,663.98,0.0,0.0
+1990-2000,Churachandpur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.698358589200368,663.98,79.09,-584.89,-0.15782429552374033
+1990-2000,Churachandpur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.2838424765625,663.98,2580.23,1916.25,0.05439131457128906
+1990-2000,Churachandpur,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.9679707145680145,663.98,3116.19,2452.21,0.2373667465970831
+1990-2000,Churachandpur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,145.02586434414832,79.09,1599.92,1520.8300000000002,22.05596852705111
+1990-2000,Churachandpur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,62.456484465625024,79.09,449.48,370.39,2.313325728122285
+1990-2000,Churachandpur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,212.5878996701592,79.09,663.98,584.89,12.434053663807942
+1990-2000,Churachandpur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,24.468437609405637,79.09,79.09,0.0,0.0
+1990-2000,Churachandpur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.23039882637867648,79.09,2580.23,2501.14,0.05762597206087629
+1990-2000,Churachandpur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.8868116623927698,79.09,3116.19,3037.1,0.8767535699853081
+1990-2000,Churachandpur,6,1,Water bodies,Forestland,Water bodies → Forestland,15.848478754105392,2580.23,1599.92,-980.31,-1.5536422207437057
+1990-2000,Churachandpur,6,2,Water bodies,Cropland,Water bodies → Cropland,0.14036452132352942,2580.23,449.48,-2130.75,-0.02990817038101103
+1990-2000,Churachandpur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.3967899375,2580.23,663.98,-1916.25,-0.07603487177343751
+1990-2000,Churachandpur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,1.125267802833946,2580.23,2580.23,0.0,0.0
+1990-2000,Churachandpur,6,8,Water bodies,Wetland,Water bodies → Wetland,0.25514546106004904,2580.23,3116.19,535.96,0.013674776130974389
+1990-2000,Churachandpur,8,1,Wetland,Forestland,Wetland → Forestland,56.64689071352634,3116.19,1599.92,-1516.27,-8.589198098219859
+1990-2000,Churachandpur,8,2,Wetland,Cropland,Wetland → Cropland,1.5311642384191178,3116.19,449.48,-2666.71,-0.40831709862346455
+1990-2000,Churachandpur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,10.612804933593749,3116.19,663.98,-2452.21,-2.6024826386207924
+1990-2000,Churachandpur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,1.41948997265625,3116.19,79.09,-3037.1,-0.43111329959542966
+1990-2000,Churachandpur,8,6,Wetland,Water bodies,Wetland → Water bodies,0.07109884382659314,3116.19,2580.23,-535.96,-0.003810613633730086
+1990-2000,Churachandpur,8,8,Wetland,Wetland,Wetland → Wetland,18.714927739767155,3116.19,3116.19,0.0,0.0
+1990-2000,Senapati,1,1,Forestland,Forestland,Forestland → Forestland,425.41748030583665,1599.92,1599.92,0.0,0.0
+1990-2000,Senapati,1,2,Forestland,Cropland,Forestland → Cropland,0.21851222686887256,1599.92,449.48,-1150.44,-0.025138520627902575
+1990-2000,Senapati,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,31.84868903624387,1599.92,663.98,-935.94,-2.980846201658209
+1990-2000,Senapati,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.33744478906250003,1599.92,79.09,-1520.8300000000002,-0.051319615854992194
+1990-2000,Senapati,1,6,Forestland,Water bodies,Forestland → Water bodies,0.56168694140625,1599.92,2580.23,980.31,0.05506273255299609
+1990-2000,Senapati,1,8,Forestland,Wetland,Forestland → Wetland,0.11298032421875001,1599.92,3116.19,1516.27,0.017130867620316407
+1990-2000,Senapati,2,1,Cropland,Forestland,Cropland → Forestland,4.120980099019608,449.48,1599.92,1150.44,0.4740940345116118
+1990-2000,Senapati,2,2,Cropland,Cropland,Cropland → Cropland,71.276862498943,449.48,449.48,0.0,0.0
+1990-2000,Senapati,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,145.9573522897365,449.48,663.98,214.5,3.130785206614848
+1990-2000,Senapati,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,5.928618489537378,449.48,79.09,-370.39,-0.21959010023397493
+1990-2000,Senapati,2,8,Cropland,Wetland,Cropland → Wetland,0.26456861171875,449.48,3116.19,2666.71,0.07055277625565078
+1990-2000,Senapati,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,534.0168818674024,663.98,1599.92,935.94,49.98077604149766
+1990-2000,Senapati,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,2.6124516983455877,663.98,449.48,-214.5,-0.05603708892951285
+1990-2000,Senapati,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,1080.6215640268053,663.98,663.98,0.0,0.0
+1990-2000,Senapati,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.813301845772058,663.98,79.09,-584.89,-0.1645472116573619
+1990-2000,Senapati,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,2.4184717710631127,663.98,2580.23,1916.25,0.463439653129969
+1990-2000,Senapati,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,32.972665147089465,79.09,1599.92,1520.8300000000002,5.014581833564808
+1990-2000,Senapati,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,175.7104573850337,79.09,449.48,370.39,6.508139631084262
+1990-2000,Senapati,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,805.9495950018833,79.09,663.98,584.89,47.139185862065155
+1990-2000,Senapati,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,141.1268436122242,79.09,79.09,0.0,0.0
+1990-2000,Senapati,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.3552060767310049,79.09,2580.23,2501.14,0.08884201267549857
+1990-2000,Senapati,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.021350671783088235,79.09,3116.19,3037.1,0.006484412527241728
+1990-2000,Senapati,6,1,Water bodies,Forestland,Water bodies → Forestland,10.79363274330576,2580.23,1599.92,-980.31,-1.058110611459007
+1990-2000,Senapati,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,1.6903798828125003,2580.23,663.98,-1916.25,-0.32391904504394536
+1990-2000,Senapati,6,6,Water bodies,Water bodies,Water bodies → Water bodies,1.3757327157169121,2580.23,2580.23,0.0,0.0
+1990-2000,Senapati,8,1,Wetland,Forestland,Wetland → Forestland,0.5043959644454656,3116.19,1599.92,-1516.27,-0.07648004690097263
+1990-2000,Senapati,8,2,Wetland,Cropland,Wetland → Cropland,0.0562071875,3116.19,449.48,-2666.71,-0.0149888268978125
+1990-2000,Senapati,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.2246715078125,3116.19,663.98,-2452.21,-0.05509417181728907
+1990-2000,Senapati,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.07203687674632353,3116.19,79.09,-3037.1,-0.02187831983662592
+1990-2000,Senapati,8,8,Wetland,Wetland,Wetland → Wetland,0.09734687005208334,3116.19,3116.19,0.0,0.0
+1990-2000,Tamenglong,1,1,Forestland,Forestland,Forestland → Forestland,2293.24675254917,1599.92,1599.92,0.0,0.0
+1990-2000,Tamenglong,1,2,Forestland,Cropland,Forestland → Cropland,1.7494632382812498,1599.92,449.48,-1150.44,-0.20126524878482813
+1990-2000,Tamenglong,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,99.11293648382349,1599.92,663.98,-935.94,-9.276376177266975
+1990-2000,Tamenglong,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,6.332170120419731,1599.92,79.09,-1520.8300000000002,-0.9630154284237938
+1990-2000,Tamenglong,1,6,Forestland,Water bodies,Forestland → Water bodies,3.4017019948988976,1599.92,2580.23,980.31,0.3334722482619338
+1990-2000,Tamenglong,1,8,Forestland,Wetland,Forestland → Wetland,0.8684827823988971,1599.92,3116.19,1516.27,0.13168543884679756
+1990-2000,Tamenglong,2,1,Cropland,Forestland,Cropland → Forestland,30.143303586228555,449.48,1599.92,1150.44,3.467806217774078
+1990-2000,Tamenglong,2,2,Cropland,Cropland,Cropland → Cropland,7.45757824689032,449.48,449.48,0.0,0.0
+1990-2000,Tamenglong,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,14.611654677879901,449.48,663.98,214.5,0.3134199928405239
+1990-2000,Tamenglong,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,0.5115715005514706,449.48,79.09,-370.39,-0.018948096808925917
+1990-2000,Tamenglong,2,6,Cropland,Water bodies,Cropland → Water bodies,0.10881318524816178,449.48,2580.23,2130.75,0.023185369446752074
+1990-2000,Tamenglong,2,8,Cropland,Wetland,Cropland → Wetland,2.4493472049325984,449.48,3116.19,2666.71,0.653169868486581
+1990-2000,Tamenglong,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1027.8304438790271,663.98,1599.92,935.94,96.19876256441367
+1990-2000,Tamenglong,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,2.7072552929687497,663.98,449.48,-214.5,-0.05807062603417968
+1990-2000,Tamenglong,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,414.33742940845593,663.98,663.98,0.0,0.0
+1990-2000,Tamenglong,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,1.664485754626225,663.98,79.09,-584.89,-0.09735410730233328
+1990-2000,Tamenglong,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.9665480062806373,663.98,2580.23,1916.25,0.18521476170352713
+1990-2000,Tamenglong,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.45160065624999995,663.98,3116.19,2452.21,0.11074196452628124
+1990-2000,Tamenglong,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,121.01070113561576,79.09,1599.92,1520.8300000000002,18.403670460807852
+1990-2000,Tamenglong,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,11.723701401991418,79.09,449.48,370.39,0.4342341762283601
+1990-2000,Tamenglong,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,36.5949956381587,79.09,663.98,584.89,2.140404699880264
+1990-2000,Tamenglong,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,11.43515847608762,79.09,79.09,0.0,0.0
+1990-2000,Tamenglong,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,3.552976602068015,79.09,2580.23,2501.14,0.8886491898496396
+1990-2000,Tamenglong,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.8219380606617646,79.09,3116.19,3037.1,0.2496308084035845
+1990-2000,Tamenglong,6,1,Water bodies,Forestland,Water bodies → Forestland,70.59187236548712,2580.23,1599.92,-980.31,-6.920191839861068
+1990-2000,Tamenglong,6,2,Water bodies,Cropland,Water bodies → Cropland,0.056339640625,2580.23,449.48,-2130.75,-0.012004568926171874
+1990-2000,Tamenglong,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.33795628515625,2580.23,663.98,-1916.25,-0.0647608731430664
+1990-2000,Tamenglong,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.33816098828125,2580.23,79.09,-2501.14,-0.08457879742297655
+1990-2000,Tamenglong,6,6,Water bodies,Water bodies,Water bodies → Water bodies,6.52995138472733,2580.23,2580.23,0.0,0.0
+1990-2000,Tamenglong,6,8,Water bodies,Wetland,Water bodies → Wetland,0.0564465625,2580.23,3116.19,535.96,0.00302530996375
+1990-2000,Tamenglong,8,1,Wetland,Forestland,Wetland → Forestland,17.433172343780637,3116.19,1599.92,-1516.27,-2.6433396229704265
+1990-2000,Tamenglong,8,2,Wetland,Cropland,Wetland → Cropland,3.99702962054228,3116.19,449.48,-2666.71,-1.0658918859396305
+1990-2000,Tamenglong,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,1.7781238451746326,3116.19,663.98,-2452.21,-0.43603330743756863
+1990-2000,Tamenglong,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.056464625,3116.19,79.09,-3037.1,-0.01714887125875
+1990-2000,Tamenglong,8,6,Wetland,Water bodies,Wetland → Water bodies,0.10382550202205883,3116.19,2580.23,-535.96,-0.0055646316063742655
+1990-2000,Tamenglong,8,8,Wetland,Wetland,Wetland → Wetland,1.4456915779718136,3116.19,3116.19,0.0,0.0
+1990-2000,Thoubal,2,1,Cropland,Forestland,Cropland → Forestland,0.21348203592218137,449.48,1599.92,1150.44,0.024559827340631436
+1990-2000,Thoubal,2,2,Cropland,Cropland,Cropland → Cropland,102.14096715352325,449.48,449.48,0.0,0.0
+1990-2000,Thoubal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,18.812487867708324,449.48,663.98,214.5,0.40352786476234354
+1990-2000,Thoubal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,18.130210655284937,449.48,79.09,-370.39,-0.6715248724610987
+1990-2000,Thoubal,2,6,Cropland,Water bodies,Cropland → Water bodies,0.50921694140625,449.48,2580.23,2130.75,0.1085013997901367
+1990-2000,Thoubal,2,8,Cropland,Wetland,Cropland → Wetland,9.228507832031248,449.48,3116.19,2666.71,2.460975412075605
+1990-2000,Thoubal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,0.5097525703125,663.98,1599.92,935.94,0.04770978206582813
+1990-2000,Thoubal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.11314182421874999,663.98,449.48,-214.5,-0.0024268921294921873
+1990-2000,Thoubal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,4.990117364276961,663.98,663.98,0.0,0.0
+1990-2000,Thoubal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.16989429647671567,663.98,79.09,-584.89,-0.009936947506626622
+1990-2000,Thoubal,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.056645671875,663.98,2580.23,1916.25,0.010854726873046873
+1990-2000,Thoubal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.4345570054993873,79.09,1599.92,1520.8300000000002,0.06608873306736332
+1990-2000,Thoubal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,223.28335332182894,79.09,449.48,370.39,8.270192123687222
+1990-2000,Thoubal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,32.45789689790135,79.09,663.98,584.89,1.898429931661352
+1990-2000,Thoubal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,222.60483957824727,79.09,79.09,0.0,0.0
+1990-2000,Thoubal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.2831322890625,79.09,2580.23,2501.14,0.07081534934657813
+1990-2000,Thoubal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,10.183829833363973,79.09,3116.19,3037.1,3.092930958690972
+1990-2000,Thoubal,6,2,Water bodies,Cropland,Water bodies → Cropland,2.5441315325520835,2580.23,449.48,-2130.75,-0.5420908262985352
+1990-2000,Thoubal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,2.6099380048866414,2580.23,79.09,-2501.14,-0.6527820341542173
+1990-2000,Thoubal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,1.01962009765625,2580.23,2580.23,0.0,0.0
+1990-2000,Thoubal,6,8,Water bodies,Wetland,Water bodies → Wetland,4.3047382382812485,2580.23,3116.19,535.96,0.23071675061892183
+1990-2000,Thoubal,8,2,Wetland,Cropland,Wetland → Cropland,18.287528847656244,3116.19,449.48,-2666.71,-4.876753605333339
+1990-2000,Thoubal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,13.518912770297192,3116.19,79.09,-3037.1,-4.10582899746696
+1990-2000,Thoubal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.7361323984374999,3116.19,2580.23,-535.96,-0.03945375202665625
+1990-2000,Thoubal,8,8,Wetland,Wetland,Wetland → Wetland,26.83073407288606,3116.19,3116.19,0.0,0.0
+1990-2000,Ukhrul,1,1,Forestland,Forestland,Forestland → Forestland,1027.4022970320038,1599.92,1599.92,0.0,0.0
+1990-2000,Ukhrul,1,2,Forestland,Cropland,Forestland → Cropland,0.0564576015625,1599.92,449.48,-1150.44,-0.00649510831415625
+1990-2000,Ukhrul,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,108.64996207850798,1599.92,663.98,-935.94,-10.168984550775876
+1990-2000,Ukhrul,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,1.1739396488970588,1599.92,79.09,-1520.8300000000002,-0.17853626362321143
+1990-2000,Ukhrul,1,6,Forestland,Water bodies,Forestland → Water bodies,1.0741365859375,1599.92,2580.23,980.31,0.10529868365603905
+1990-2000,Ukhrul,2,1,Cropland,Forestland,Cropland → Forestland,13.785563487009803,449.48,1599.92,1150.44,1.585946365799556
+1990-2000,Ukhrul,2,2,Cropland,Cropland,Cropland → Cropland,5.344550162208946,449.48,449.48,0.0,0.0
+1990-2000,Ukhrul,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,85.66881315421264,449.48,663.98,214.5,1.8375960421578612
+1990-2000,Ukhrul,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,2.1579301854626225,449.48,79.09,-370.39,-0.07992757613935007
+1990-2000,Ukhrul,2,6,Cropland,Water bodies,Cropland → Water bodies,0.0561280546875,449.48,2580.23,2130.75,0.011959485252539061
+1990-2000,Ukhrul,2,8,Cropland,Wetland,Cropland → Wetland,3.327547380713848,449.48,3116.19,2666.71,0.8873603875623426
+1990-2000,Ukhrul,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,917.7811081889098,663.98,1599.92,935.94,85.89880503983284
+1990-2000,Ukhrul,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.06955203125,663.98,449.48,-214.5,-0.0229418910703125
+1990-2000,Ukhrul,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,1213.940927167954,663.98,663.98,0.0,0.0
+1990-2000,Ukhrul,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.4234322500000003,663.98,79.09,-584.89,-0.14174412887025
+1990-2000,Ukhrul,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.674713796875,663.98,2580.23,1916.25,0.1292920313261719
+1990-2000,Ukhrul,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,113.53744223250614,79.09,1599.92,1520.8300000000002,17.267114827046235
+1990-2000,Ukhrul,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,17.11195848913909,79.09,449.48,370.39,0.6338098304792228
+1990-2000,Ukhrul,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,713.5228788210004,79.09,663.98,584.89,41.73323965936149
+1990-2000,Ukhrul,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,92.16320925519304,79.09,79.09,0.0,0.0
+1990-2000,Ukhrul,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.50641830078125,79.09,2580.23,2501.14,0.12666230688160157
+1990-2000,Ukhrul,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.37835194898897057,79.09,3116.19,3037.1,0.11490927042744024
+1990-2000,Ukhrul,6,1,Water bodies,Forestland,Water bodies → Forestland,60.11480161648286,2580.23,1599.92,-980.31,-5.89311411726543
+1990-2000,Ukhrul,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,3.2118829023437496,2580.23,663.98,-1916.25,-0.615477061161621
+1990-2000,Ukhrul,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.056539578125,2580.23,79.09,-2501.14,-0.014141340043156252
+1990-2000,Ukhrul,6,6,Water bodies,Water bodies,Water bodies → Water bodies,1.2412347421875003,2580.23,2580.23,0.0,0.0
+1990-2000,Ukhrul,8,1,Wetland,Forestland,Wetland → Forestland,22.834993022212014,3116.19,1599.92,-1516.27,-3.462401486978941
+1990-2000,Ukhrul,8,2,Wetland,Cropland,Wetland → Cropland,0.533983758884804,3116.19,449.48,-2666.71,-0.14239798296556958
+1990-2000,Ukhrul,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,2.453530034175858,3116.19,663.98,-2452.21,-0.6016570885106381
+1990-2000,Ukhrul,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.10303262789522058,3116.19,79.09,-3037.1,-0.031292039418057443
+1990-2000,Ukhrul,8,8,Wetland,Wetland,Wetland → Wetland,3.158567104733456,3116.19,3116.19,0.0,0.0
+2000-2010,East Imphal,1,1,Forestland,Forestland,Forestland → Forestland,89.40047870000012,1599.92,1599.92,0.0,0.0
+2000-2010,East Imphal,1,2,Forestland,Cropland,Forestland → Cropland,2.037225441390931,1599.92,449.48,-1150.44,-0.2343705636793783
+2000-2010,East Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,0.8563190744025736,1599.92,663.98,-935.94,-0.08014632744963449
+2000-2010,East Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,1.3787562353553922,1599.92,79.09,-1520.8300000000002,-0.2096853845415541
+2000-2010,East Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.24217114131433826,1599.92,2580.23,980.31,0.02374027915418589
+2000-2010,East Imphal,1,8,Forestland,Wetland,Forestland → Wetland,3.6967197430147056,1599.92,3116.19,1516.27,0.5605225244740908
+2000-2010,East Imphal,2,1,Cropland,Forestland,Cropland → Forestland,1.9204050391237748,449.48,1599.92,1150.44,0.22093107732095557
+2000-2010,East Imphal,2,2,Cropland,Cropland,Cropland → Cropland,140.34464959099225,449.48,449.48,0.0,0.0
+2000-2010,East Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,2.377812429212623,449.48,663.98,214.5,0.051004076606610764
+2000-2010,East Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,106.58339803135713,449.48,79.09,-370.39,-3.947742479683437
+2000-2010,East Imphal,2,8,Cropland,Wetland,Cropland → Wetland,8.62028218970588,449.48,3116.19,2666.71,2.298779271811057
+2000-2010,East Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,0.5662716938419117,663.98,1599.92,935.94,0.052999632913439884
+2000-2010,East Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,18.44635310795037,663.98,449.48,-214.5,-0.3956742741655354
+2000-2010,East Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,38.54316217063413,663.98,663.98,0.0,0.0
+2000-2010,East Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,26.340389232521417,663.98,79.09,-584.89,-1.540623025820945
+2000-2010,East Imphal,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.0565136484375,663.98,3116.19,2452.21,0.013858333383492186
+2000-2010,East Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.22600059765625,79.09,1599.92,1520.8300000000002,0.03437084889335547
+2000-2010,East Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,11.791127989139092,79.09,449.48,370.39,0.43673158958972286
+2000-2010,East Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.5696488121629902,79.09,663.98,584.89,0.03331818937460113
+2000-2010,East Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,110.93947086181097,79.09,79.09,0.0,0.0
+2000-2010,East Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.19983466415441176,79.09,3116.19,3037.1,0.06069178585033639
+2000-2010,East Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.26962369957107846,2580.23,1599.92,-980.31,-0.02643148089265239
+2000-2010,East Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.1379447627297794,2580.23,79.09,-2501.14,-0.03450191638539604
+2000-2010,East Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.018177594209558823,2580.23,3116.19,535.96,0.0009742463392555147
+2000-2010,East Imphal,8,1,Wetland,Forestland,Wetland → Forestland,4.553028877389706,3116.19,1599.92,-1516.27,-0.690362109591969
+2000-2010,East Imphal,8,2,Wetland,Cropland,Wetland → Cropland,9.662187455438117,3116.19,449.48,-2666.71,-2.576625190929138
+2000-2010,East Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,1.515167662545956,3116.19,79.09,-3037.1,-0.4601715707918323
+2000-2010,East Imphal,8,8,Wetland,Wetland,Wetland → Wetland,16.666114492156847,3116.19,3116.19,0.0,0.0
+2000-2010,West Imphal,1,1,Forestland,Forestland,Forestland → Forestland,0.28186615625,1599.92,1599.92,0.0,0.0
+2000-2010,West Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,2.2663364265012254,1599.92,663.98,-935.94,-0.2121154915019557
+2000-2010,West Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.29652408189338236,1599.92,79.09,-1520.8300000000002,-0.04509627194659127
+2000-2010,West Imphal,2,2,Cropland,Cropland,Cropland → Cropland,33.22189533805146,449.48,449.48,0.0,0.0
+2000-2010,West Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,0.8528910835018382,449.48,663.98,214.5,0.018294513741114432
+2000-2010,West Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,88.59623475295626,449.48,79.09,-370.39,-3.2815159390147466
+2000-2010,West Imphal,2,8,Cropland,Wetland,Cropland → Wetland,1.0759014652420342,449.48,3116.19,2666.71,0.2869117196375585
+2000-2010,West Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,0.2656116691023284,663.98,1599.92,935.94,0.024859658557963328
+2000-2010,West Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,4.234859818903187,663.98,449.48,-214.5,-0.09083774311547337
+2000-2010,West Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,27.257844571890324,663.98,663.98,0.0,0.0
+2000-2010,West Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,7.722624494071691,663.98,79.09,-584.89,-0.4516885840337591
+2000-2010,West Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,11.979292772135414,79.09,449.48,370.39,0.44370102498712355
+2000-2010,West Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,1.3310482112132351,79.09,663.98,584.89,0.0778516788256509
+2000-2010,West Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,289.37814744233805,79.09,79.09,0.0,0.0
+2000-2010,West Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.0947826717218136,79.09,3116.19,3037.1,0.6362064452286321
+2000-2010,West Imphal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.05642545703125,2580.23,449.48,-2130.75,-0.012022854256933594
+2000-2010,West Imphal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.112754140625,2580.23,663.98,-1916.25,-0.021606512197265622
+2000-2010,West Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.2053588710324755,2580.23,79.09,-2501.14,-0.05136312866941658
+2000-2010,West Imphal,8,2,Wetland,Cropland,Wetland → Cropland,5.623296006372544,3116.19,449.48,-2666.71,-1.4995699693153728
+2000-2010,West Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,5.181736070818014,3116.19,79.09,-3037.1,-1.573745062068139
+2000-2010,West Imphal,8,8,Wetland,Wetland,Wetland → Wetland,5.900792982123167,3116.19,3116.19,0.0,0.0
+2000-2010,Bishnupur,2,2,Cropland,Cropland,Cropland → Cropland,28.942946643704055,449.48,449.48,0.0,0.0
+2000-2010,Bishnupur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,0.38702976845894604,449.48,663.98,214.5,0.008301788533444392
+2000-2010,Bishnupur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,106.78557513402252,449.48,79.09,-370.39,-3.9552309173890605
+2000-2010,Bishnupur,2,6,Cropland,Water bodies,Cropland → Water bodies,2.829887074218751,449.48,2580.23,2130.75,0.6029781883391604
+2000-2010,Bishnupur,2,8,Cropland,Wetland,Cropland → Wetland,11.886867730070465,449.48,3116.19,2666.71,3.169882904445621
+2000-2010,Bishnupur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,2.180578640533089,663.98,449.48,-214.5,-0.04677341183943475
+2000-2010,Bishnupur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,1.4475191990655638,663.98,663.98,0.0,0.0
+2000-2010,Bishnupur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.9518092767463235,663.98,79.09,-584.89,-0.17264837278761572
+2000-2010,Bishnupur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,7.538515557429533,79.09,449.48,370.39,0.27921907773163246
+2000-2010,Bishnupur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.01866689613970588,79.09,663.98,584.89,0.0010918080883152573
+2000-2010,Bishnupur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,199.62656403814304,79.09,79.09,0.0,0.0
+2000-2010,Bishnupur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.3017294687499998,79.09,2580.23,2501.14,0.3255807643469374
+2000-2010,Bishnupur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,10.703945001026348,79.09,3116.19,3037.1,3.250895136261712
+2000-2010,Bishnupur,6,2,Water bodies,Cropland,Water bodies → Cropland,0.6224507968749999,2580.23,449.48,-2130.75,-0.1326287035441406
+2000-2010,Bishnupur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,5.058796535217526,2580.23,79.09,-2501.14,-1.2652758366093964
+2000-2010,Bishnupur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,21.56538822265623,2580.23,2580.23,0.0,0.0
+2000-2010,Bishnupur,6,8,Water bodies,Wetland,Water bodies → Wetland,9.054933269531249,2580.23,3116.19,535.96,0.48530820351379683
+2000-2010,Bishnupur,8,2,Wetland,Cropland,Wetland → Cropland,1.2205249210477942,3116.19,449.48,-2666.71,-0.32547860122073635
+2000-2010,Bishnupur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,12.028925649463845,3116.19,79.09,-3037.1,-3.653305008998664
+2000-2010,Bishnupur,8,6,Wetland,Water bodies,Wetland → Water bodies,22.808461746093716,3116.19,2580.23,-535.96,-1.2224423157436388
+2000-2010,Bishnupur,8,8,Wetland,Wetland,Wetland → Wetland,31.792583579748772,3116.19,3116.19,0.0,0.0
+2000-2010,Chandel,1,1,Forestland,Forestland,Forestland → Forestland,547.8839574203585,1599.92,1599.92,0.0,0.0
+2000-2010,Chandel,1,2,Forestland,Cropland,Forestland → Cropland,133.46894580775125,1599.92,449.48,-1150.44,-15.354801401506936
+2000-2010,Chandel,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1095.2353918679514,1599.92,663.98,-935.94,-102.50746126648905
+2000-2010,Chandel,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,351.5348323313264,1599.92,79.09,-1520.8300000000002,-53.46247190544512
+2000-2010,Chandel,1,6,Forestland,Water bodies,Forestland → Water bodies,3.4951100261335784,1599.92,2580.23,980.31,0.34262913097190084
+2000-2010,Chandel,1,8,Forestland,Wetland,Forestland → Wetland,34.80315014785539,1599.92,3116.19,1516.27,5.277097247468869
+2000-2010,Chandel,2,1,Cropland,Forestland,Cropland → Forestland,0.5678813671875,449.48,1599.92,1150.44,0.06533134400671875
+2000-2010,Chandel,2,2,Cropland,Cropland,Cropland → Cropland,34.96883491965381,449.48,449.48,0.0,0.0
+2000-2010,Chandel,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,2.076201300827206,449.48,663.98,214.5,0.04453451790274357
+2000-2010,Chandel,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,55.55383342964151,449.48,79.09,-370.39,-2.0576584364004917
+2000-2010,Chandel,2,8,Cropland,Wetland,Cropland → Wetland,1.4563657082873775,449.48,3116.19,2666.71,0.3883704997947033
+2000-2010,Chandel,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,27.274280632981007,663.98,1599.92,935.94,2.5527090215632247
+2000-2010,Chandel,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,109.74502795035232,663.98,449.48,-214.5,-2.3540308495350573
+2000-2010,Chandel,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,427.8908628034617,663.98,663.98,0.0,0.0
+2000-2010,Chandel,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,306.1089944202202,663.98,79.09,-584.89,-17.90400897464426
+2000-2010,Chandel,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.22633528125000002,663.98,2580.23,1916.25,0.04337149826953125
+2000-2010,Chandel,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,1.4562449332567402,663.98,3116.19,2452.21,0.3571018387781511
+2000-2010,Chandel,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.25484734342830884,79.09,1599.92,1520.8300000000002,0.038757948530607496
+2000-2010,Chandel,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,1.5488471255208334,79.09,449.48,370.39,0.057367748682166146
+2000-2010,Chandel,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.7935378203125001,79.09,663.98,584.89,0.046413233572257816
+2000-2010,Chandel,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,47.7812333146599,79.09,79.09,0.0,0.0
+2000-2010,Chandel,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.0567390390625,79.09,3116.19,3037.1,0.017232213553671875
+2000-2010,Chandel,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.11324886328125,2580.23,79.09,-2501.14,-0.028325126190726562
+2000-2010,Chandel,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.169867859375,2580.23,2580.23,0.0,0.0
+2000-2010,Chandel,8,1,Wetland,Forestland,Wetland → Forestland,0.7825754699908088,3116.19,1599.92,-1516.27,-0.11865957078829638
+2000-2010,Chandel,8,2,Wetland,Cropland,Wetland → Cropland,5.053500370848651,3116.19,449.48,-2666.71,-1.3476219973945807
+2000-2010,Chandel,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.2659774935202206,3116.19,663.98,-2452.21,-0.06522326693852201
+2000-2010,Chandel,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.5773883456035538,3116.19,79.09,-3037.1,-0.17535861444325532
+2000-2010,Chandel,8,8,Wetland,Wetland,Wetland → Wetland,4.380941403416053,3116.19,3116.19,0.0,0.0
+2000-2010,Churachandpur,1,1,Forestland,Forestland,Forestland → Forestland,1953.429998291686,1599.92,1599.92,0.0,0.0
+2000-2010,Churachandpur,1,2,Forestland,Cropland,Forestland → Cropland,14.09955957420343,1599.92,449.48,-1150.44,-1.6220697316546595
+2000-2010,Churachandpur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1124.1939630215995,1599.92,663.98,-935.94,-105.21780977504359
+2000-2010,Churachandpur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,84.60749988871017,1599.92,79.09,-1520.8300000000002,-12.867362405574712
+2000-2010,Churachandpur,1,6,Forestland,Water bodies,Forestland → Water bodies,1.7437956365196081,1599.92,2580.23,980.31,0.1709460300436537
+2000-2010,Churachandpur,1,8,Forestland,Wetland,Forestland → Wetland,26.2083227890625,1599.92,3116.19,1516.27,3.9738893595371794
+2000-2010,Churachandpur,2,1,Cropland,Forestland,Cropland → Forestland,1.9138187096200976,449.48,1599.92,1150.44,0.22017335962953452
+2000-2010,Churachandpur,2,2,Cropland,Cropland,Cropland → Cropland,59.6414587812806,449.48,449.48,0.0,0.0
+2000-2010,Churachandpur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,3.25554547835478,449.48,663.98,214.5,0.06983145051071003
+2000-2010,Churachandpur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,91.75878536363366,449.48,79.09,-370.39,-3.3986536510836274
+2000-2010,Churachandpur,2,6,Cropland,Water bodies,Cropland → Water bodies,4.338545270940562,449.48,2580.23,2130.75,0.9244355336056603
+2000-2010,Churachandpur,2,8,Cropland,Wetland,Cropland → Wetland,1.0076412840533089,449.48,3116.19,2666.71,0.26870870885977993
+2000-2010,Churachandpur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,86.31851326153493,663.98,1599.92,935.94,8.0788949302001
+2000-2010,Churachandpur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,93.82755681193318,663.98,449.48,-214.5,-2.0126010936159666
+2000-2010,Churachandpur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,921.0229312330891,663.98,663.98,0.0,0.0
+2000-2010,Churachandpur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,191.6373846423253,663.98,79.09,-584.89,-11.208678990344962
+2000-2010,Churachandpur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.0567390390625,663.98,2580.23,1916.25,0.010872618360351563
+2000-2010,Churachandpur,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,8.771816541804537,663.98,3116.19,2452.21,2.15103362419785
+2000-2010,Churachandpur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,8.966490637699144,79.09,1599.92,1520.8300000000002,1.3636507956531991
+2000-2010,Churachandpur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,2.0326667490962005,79.09,449.48,370.39,0.07528794371977417
+2000-2010,Churachandpur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,8.140086936642156,79.09,663.98,584.89,0.47610554483726303
+2000-2010,Churachandpur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,27.45707994310662,79.09,79.09,0.0,0.0
+2000-2010,Churachandpur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.11346208203125,79.09,2580.23,2501.14,0.02837845518516406
+2000-2010,Churachandpur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.34020370703125,79.09,3116.19,3037.1,0.10332326786246095
+2000-2010,Churachandpur,6,1,Water bodies,Forestland,Water bodies → Forestland,2.3797789433670338,2580.23,1599.92,-980.31,-0.2332921095972137
+2000-2010,Churachandpur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.15336349511335784,2580.23,663.98,-1916.25,-0.029388279751097198
+2000-2010,Churachandpur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.277999986596201,2580.23,79.09,-2501.14,-0.06953168864752221
+2000-2010,Churachandpur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.37556429059436275,2580.23,2580.23,0.0,0.0
+2000-2010,Churachandpur,6,8,Water bodies,Wetland,Water bodies → Wetland,0.0415575529564951,2580.23,3116.19,535.96,0.0022273186082563115
+2000-2010,Churachandpur,8,1,Wetland,Forestland,Wetland → Forestland,3.1320041771446077,3116.19,1599.92,-1516.27,-0.47489639736790534
+2000-2010,Churachandpur,8,2,Wetland,Cropland,Wetland → Cropland,8.275951299846817,3116.19,449.48,-2666.71,-2.2069562090814503
+2000-2010,Churachandpur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,1.9506680905943625,3116.19,663.98,-2452.21,-0.47834477984364016
+2000-2010,Churachandpur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,2.797214458517156,3116.19,79.09,-3037.1,-0.8495420031962454
+2000-2010,Churachandpur,8,6,Wetland,Water bodies,Wetland → Water bodies,0.05663975,3116.19,2580.23,-535.96,-0.0030356640410000003
+2000-2010,Churachandpur,8,8,Wetland,Wetland,Wetland → Wetland,16.36023132666973,3116.19,3116.19,0.0,0.0
+2000-2010,Senapati,1,1,Forestland,Forestland,Forestland → Forestland,579.3995216702343,1599.92,1599.92,0.0,0.0
+2000-2010,Senapati,1,2,Forestland,Cropland,Forestland → Cropland,0.8577848346660538,1599.92,449.48,-1150.44,-0.0986829985193215
+2000-2010,Senapati,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,419.56021889373466,1599.92,663.98,-935.94,-39.2683191271402
+2000-2010,Senapati,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,7.959796353186274,1599.92,79.09,-1520.8300000000002,-1.2105497087816282
+2000-2010,Senapati,1,6,Forestland,Water bodies,Forestland → Water bodies,2.3600238359374996,1599.92,2580.23,980.31,0.231355496660789
+2000-2010,Senapati,1,8,Forestland,Wetland,Forestland → Wetland,0.11236001953125,1599.92,3116.19,1516.27,0.01703681268146484
+2000-2010,Senapati,2,1,Cropland,Forestland,Cropland → Forestland,0.1685764609375,449.48,1599.92,1150.44,0.01939371037209375
+2000-2010,Senapati,2,2,Cropland,Cropland,Cropland → Cropland,109.80327835965073,449.48,449.48,0.0,0.0
+2000-2010,Senapati,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,29.57908954610907,449.48,663.98,214.5,0.6344714707640395
+2000-2010,Senapati,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,110.1045477805147,449.48,79.09,-370.39,-4.078162345242483
+2000-2010,Senapati,2,8,Cropland,Wetland,Cropland → Wetland,0.21899884947916665,449.48,3116.19,2666.71,0.05840064218945885
+2000-2010,Senapati,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,52.872988981066186,663.98,1599.92,935.94,4.948594530693908
+2000-2010,Senapati,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,77.47642402124696,663.98,449.48,-214.5,-1.6618692952557472
+2000-2010,Senapati,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,1746.7778120533544,663.98,663.98,0.0,0.0
+2000-2010,Senapati,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,190.23715845134808,663.98,79.09,-584.89,-11.126781160660899
+2000-2010,Senapati,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.6738777929687501,663.98,2580.23,1916.25,0.12913183207763673
+2000-2010,Senapati,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.112250953125,663.98,3116.19,2452.21,0.027526290976265622
+2000-2010,Senapati,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.73020790625,79.09,1599.92,1520.8300000000002,0.11105220900621876
+2000-2010,Senapati,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,16.158715415333948,79.09,449.48,370.39,0.5985026602685541
+2000-2010,Senapati,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,41.68242955931373,79.09,663.98,584.89,2.437963622494701
+2000-2010,Senapati,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,91.55825815822612,79.09,79.09,0.0,0.0
+2000-2010,Senapati,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.14863457421875,79.09,3116.19,3037.1,0.04514180653597657
+2000-2010,Senapati,6,1,Water bodies,Forestland,Water bodies → Forestland,3.4011213969362752,2580.23,1599.92,-980.31,-0.3334153316630599
+2000-2010,Senapati,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.449541640625,2580.23,663.98,-1916.25,-0.08614341688476562
+2000-2010,Senapati,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.1692512109375,2580.23,79.09,-2501.14,-0.04233209737242187
+2000-2010,Senapati,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.691183256418505,2580.23,2580.23,0.0,0.0
+2000-2010,Senapati,8,1,Wetland,Forestland,Wetland → Forestland,0.1482786915134804,3116.19,1599.92,-1516.27,-0.022483053158114493
+2000-2010,Senapati,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.0562071875,3116.19,663.98,-2452.21,-0.0137831827259375
+2000-2010,Senapati,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.05648966015625,3116.19,79.09,-3037.1,-0.017156474686054687
+2000-2010,Senapati,8,8,Wetland,Wetland,Wetland → Wetland,0.23527093860294118,3116.19,3116.19,0.0,0.0
+2000-2010,Tamenglong,1,1,Forestland,Forestland,Forestland → Forestland,2988.011445237031,1599.92,1599.92,0.0,0.0
+2000-2010,Tamenglong,1,2,Forestland,Cropland,Forestland → Cropland,3.6624655105851716,1599.92,449.48,-1150.44,-0.4213446821997605
+2000-2010,Tamenglong,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,532.5393594665746,1599.92,663.98,-935.94,-49.84248880991459
+2000-2010,Tamenglong,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,25.89368566761642,1599.92,79.09,-1520.8300000000002,-3.937989397388108
+2000-2010,Tamenglong,1,6,Forestland,Water bodies,Forestland → Water bodies,5.597581925765932,1599.92,2580.23,980.31,0.5487365537647602
+2000-2010,Tamenglong,1,8,Forestland,Wetland,Forestland → Wetland,4.552371489506739,1599.92,3116.19,1516.27,0.6902624318394383
+2000-2010,Tamenglong,2,1,Cropland,Forestland,Cropland → Forestland,2.0739311487898284,449.48,1599.92,1150.44,0.238593335081377
+2000-2010,Tamenglong,2,2,Cropland,Cropland,Cropland → Cropland,12.205052747625608,449.48,449.48,0.0,0.0
+2000-2010,Tamenglong,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,4.805913559053308,449.48,663.98,214.5,0.10308684584169345
+2000-2010,Tamenglong,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,6.469893352619484,449.48,79.09,-370.39,-0.23963837988767303
+2000-2010,Tamenglong,2,8,Cropland,Wetland,Cropland → Wetland,2.1365766332107845,449.48,3116.19,2666.71,0.5697630273549531
+2000-2010,Tamenglong,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,181.8136494459559,663.98,1599.92,935.94,17.016666706244795
+2000-2010,Tamenglong,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,4.707767926991422,663.98,449.48,-214.5,-0.10098162203396599
+2000-2010,Tamenglong,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,369.0283036312043,663.98,663.98,0.0,0.0
+2000-2010,Tamenglong,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,10.181038774479164,663.98,79.09,-584.89,-0.5954787768805119
+2000-2010,Tamenglong,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,1.0423365600183825,663.98,3116.19,2452.21,0.2556028135842678
+2000-2010,Tamenglong,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,5.456436315854779,79.09,1599.92,1520.8300000000002,0.8298312042241425
+2000-2010,Tamenglong,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.7134280422334558,79.09,449.48,370.39,0.02642466125628497
+2000-2010,Tamenglong,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,3.910815531449142,79.09,663.98,584.89,0.22873968961892885
+2000-2010,Tamenglong,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,10.107882804886641,79.09,79.09,0.0,0.0
+2000-2010,Tamenglong,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.036637649448529416,79.09,2580.23,2501.14,0.009163589054169486
+2000-2010,Tamenglong,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.11281112109375,79.09,3116.19,3037.1,0.03426186558738281
+2000-2010,Tamenglong,6,1,Water bodies,Forestland,Water bodies → Forestland,11.529576877098654,2580.23,1599.92,-980.31,-1.1302559508388583
+2000-2010,Tamenglong,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.5418516981158088,2580.23,663.98,-1916.25,-0.10383233165144186
+2000-2010,Tamenglong,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.30929942368259805,2580.23,79.09,-2501.14,-0.07736011605494932
+2000-2010,Tamenglong,6,6,Water bodies,Water bodies,Water bodies → Water bodies,2.2266441216605393,2580.23,2580.23,0.0,0.0
+2000-2010,Tamenglong,6,8,Water bodies,Wetland,Water bodies → Wetland,0.0564445546875,2580.23,3116.19,535.96,0.0030252023530312503
+2000-2010,Tamenglong,8,1,Wetland,Forestland,Wetland → Forestland,1.9208855268995098,3116.19,1599.92,-1516.27,-0.29125810978719197
+2000-2010,Tamenglong,8,2,Wetland,Cropland,Wetland → Cropland,1.5825433915900735,3116.19,449.48,-2666.71,-0.4220184287787165
+2000-2010,Tamenglong,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.56442206640625,3116.19,663.98,-2452.21,-0.13840814354620706
+2000-2010,Tamenglong,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.7290036142769607,3116.19,79.09,-3037.1,-0.2214056876920557
+2000-2010,Tamenglong,8,8,Wetland,Wetland,Wetland → Wetland,1.2966522455422793,3116.19,3116.19,0.0,0.0
+2000-2010,Thoubal,1,1,Forestland,Forestland,Forestland → Forestland,0.056569421875,1599.92,1599.92,0.0,0.0
+2000-2010,Thoubal,1,2,Forestland,Cropland,Forestland → Cropland,0.14436777274816176,1599.92,449.48,-1150.44,-0.01660864604803952
+2000-2010,Thoubal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,0.22663582421875,1599.92,663.98,-935.94,-0.02121175333192969
+2000-2010,Thoubal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.730218592892157,1599.92,79.09,-1520.8300000000002,-0.11105383426281792
+2000-2010,Thoubal,2,2,Cropland,Cropland,Cropland → Cropland,73.0978023739583,449.48,449.48,0.0,0.0
+2000-2010,Thoubal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,0.06919134586397059,449.48,663.98,214.5,0.0014841543687821692
+2000-2010,Thoubal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,255.1438773662071,449.48,79.09,-370.39,-9.450274073766945
+2000-2010,Thoubal,2,8,Cropland,Wetland,Cropland → Wetland,18.058251593750008,449.48,3116.19,2666.71,4.815612010756908
+2000-2010,Thoubal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,0.05657041796875,663.98,1599.92,935.94,0.0052946516993671875
+2000-2010,Thoubal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,12.208925245741419,663.98,449.48,-214.5,-0.2618814465211534
+2000-2010,Thoubal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,4.719645129810049,663.98,663.98,0.0,0.0
+2000-2010,Thoubal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,39.27536133636641,663.98,79.09,-584.89,-2.297176609202735
+2000-2010,Thoubal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,12.665637171583954,79.09,449.48,370.39,0.4691225351982981
+2000-2010,Thoubal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.11308114453125001,79.09,663.98,584.89,0.006614003062488281
+2000-2010,Thoubal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,239.84926994220226,79.09,79.09,0.0,0.0
+2000-2010,Thoubal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,4.405807046874999,79.09,3116.19,3037.1,1.338087658206406
+2000-2010,Thoubal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.22659353906250002,2580.23,449.48,-2130.75,-0.048281418335742184
+2000-2010,Thoubal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,1.41517744921875,2580.23,79.09,-2501.14,-0.35395569253389847
+2000-2010,Thoubal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.9629764101562499,2580.23,3116.19,535.96,0.05161168367873437
+2000-2010,Thoubal,8,2,Wetland,Cropland,Wetland → Cropland,4.360383003906252,3116.19,449.48,-2666.71,-1.1627876960346841
+2000-2010,Thoubal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,24.113568155177703,3116.19,79.09,-3037.1,-7.32353178440902
+2000-2010,Thoubal,8,8,Wetland,Wetland,Wetland → Wetland,22.07385881747858,3116.19,3116.19,0.0,0.0
+2000-2010,Ukhrul,1,1,Forestland,Forestland,Forestland → Forestland,929.7937877004606,1599.92,1599.92,0.0,0.0
+2000-2010,Ukhrul,1,2,Forestland,Cropland,Forestland → Cropland,25.038930277343763,1599.92,449.48,-1150.44,-2.8805786948267356
+2000-2010,Ukhrul,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1027.2910315272827,1599.92,663.98,-935.94,-96.1482768047645
+2000-2010,Ukhrul,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,152.38712602697615,1599.92,79.09,-1520.8300000000002,-23.175491287560614
+2000-2010,Ukhrul,1,6,Forestland,Water bodies,Forestland → Water bodies,10.188400374188113,1599.92,2580.23,980.31,0.998779077082035
+2000-2010,Ukhrul,1,8,Forestland,Wetland,Forestland → Wetland,11.095028274433206,1599.92,3116.19,1516.27,1.6823058521674839
+2000-2010,Ukhrul,2,1,Cropland,Forestland,Cropland → Forestland,0.49964363327205885,449.48,1599.92,1150.44,0.05748100214615074
+2000-2010,Ukhrul,2,2,Cropland,Cropland,Cropland → Cropland,8.352306858976716,449.48,449.48,0.0,0.0
+2000-2010,Ukhrul,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,5.524795776960784,449.48,663.98,214.5,0.11850686941580882
+2000-2010,Ukhrul,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,8.815492173621323,449.48,79.09,-370.39,-0.32651701461876015
+2000-2010,Ukhrul,2,8,Cropland,Wetland,Cropland → Wetland,0.9242636002144607,449.48,3116.19,2666.71,0.24647429853279046
+2000-2010,Ukhrul,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,118.41255476554845,663.98,1599.92,935.94,11.082704650726741
+2000-2010,Ukhrul,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,29.798749143872552,663.98,449.48,-214.5,-0.6391831691360662
+2000-2010,Ukhrul,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,1788.7941637554663,663.98,663.98,0.0,0.0
+2000-2010,Ukhrul,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,189.44481861188726,663.98,79.09,-584.89,-11.080437995790673
+2000-2010,Ukhrul,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.17096154120710783,663.98,2580.23,1916.25,0.032760505333812036
+2000-2010,Ukhrul,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,1.2205059417738973,663.98,3116.19,2452.21,0.2992936875477369
+2000-2010,Ukhrul,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,1.7421194791053922,79.09,1599.92,1520.8300000000002,0.2649467567407854
+2000-2010,Ukhrul,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,3.972699779610907,79.09,449.48,370.39,0.1471448271370084
+2000-2010,Ukhrul,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,25.908777395955884,79.09,663.98,584.89,1.5153784811120636
+2000-2010,Ukhrul,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,66.2945136067555,79.09,79.09,0.0,0.0
+2000-2010,Ukhrul,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.11311399218750001,79.09,2580.23,2501.14,0.028291393041984376
+2000-2010,Ukhrul,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.04685929195772059,79.09,3116.19,3037.1,0.014231635560479319
+2000-2010,Ukhrul,6,1,Water bodies,Forestland,Water bodies → Forestland,0.8442578242187501,2580.23,1599.92,-980.31,-0.0827634387659883
+2000-2010,Ukhrul,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,1.4667239062499997,2580.23,663.98,-1916.25,-0.28106096853515616
+2000-2010,Ukhrul,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.9032562929687501,2580.23,79.09,-2501.14,-0.22591704445958594
+2000-2010,Ukhrul,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.33839345703125,2580.23,2580.23,0.0,0.0
+2000-2010,Ukhrul,8,1,Wetland,Forestland,Wetland → Forestland,0.24043974528186274,3116.19,1599.92,-1516.27,-0.036457157257853
+2000-2010,Ukhrul,8,2,Wetland,Cropland,Wetland → Cropland,3.1622060176623776,3116.19,449.48,-2666.71,-0.843268640936044
+2000-2010,Ukhrul,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.168697765625,3116.19,663.98,-2452.21,-0.04136823478432813
+2000-2010,Ukhrul,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.4413996854166667,3116.19,79.09,-3037.1,-0.13405749845789583
+2000-2010,Ukhrul,8,8,Wetland,Wetland,Wetland → Wetland,2.8517232204503675,3116.19,3116.19,0.0,0.0
+2010-2020,East Imphal,1,1,Forestland,Forestland,Forestland → Forestland,96.62550982329974,1599.92,1599.92,0.0,0.0
+2010-2020,East Imphal,1,2,Forestland,Cropland,Forestland → Cropland,0.16954891796875002,1599.92,449.48,-1150.44,-0.01950558571879688
+2010-2020,East Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.05648766015625,1599.92,79.09,-1520.8300000000002,-0.00859081281954297
+2010-2020,East Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.08426220615808824,1599.92,2580.23,980.31,0.00826030833188355
+2010-2020,East Imphal,2,1,Cropland,Forestland,Cropland → Forestland,65.19117845182288,449.48,1599.92,1150.44,7.4998539338115116
+2010-2020,East Imphal,2,2,Cropland,Cropland,Cropland → Cropland,102.75202957153749,449.48,449.48,0.0,0.0
+2010-2020,East Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,12.247938396982232,449.48,663.98,214.5,0.26271827861526886
+2010-2020,East Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.7763612287990198,449.48,79.09,-370.39,-0.0657946435534869
+2010-2020,East Imphal,2,6,Cropland,Water bodies,Cropland → Water bodies,0.31403593576899513,449.48,2580.23,2130.75,0.06691320701397864
+2010-2020,East Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,36.78962239894298,663.98,1599.92,935.94,3.4432879188066696
+2010-2020,East Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.8262191215839461,663.98,449.48,-214.5,-0.017722400157975646
+2010-2020,East Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,4.731100965885416,663.98,663.98,0.0,0.0
+2010-2020,East Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,56.05326263973652,79.09,1599.92,1520.8300000000002,8.52474834203905
+2010-2020,East Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,138.71265806614574,79.09,449.48,370.39,5.137778142111972
+2010-2020,East Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,16.485607456985292,79.09,663.98,584.89,0.9642266945516127
+2010-2020,East Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,35.278218360048946,79.09,79.09,0.0,0.0
+2010-2020,East Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.36538026340379903,79.09,2580.23,2501.14,0.09138671920097778
+2010-2020,East Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.24217114131433826,2580.23,1599.92,-980.31,-0.02374027915418589
+2010-2020,East Imphal,8,1,Wetland,Forestland,Wetland → Forestland,23.771957843229156,3116.19,1599.92,-1516.27,-3.6044706518953076
+2010-2020,East Imphal,8,2,Wetland,Cropland,Wetland → Cropland,5.395059719209561,3116.19,449.48,-2666.71,-1.4387059703813327
+2010-2020,East Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.06823123656556372,3116.19,79.09,-3037.1,-0.020722508857327356
+2010-2020,East Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.022393532674632354,3116.19,2580.23,-535.96,-0.0012002037772295957
+2010-2020,West Imphal,1,1,Forestland,Forestland,Forestland → Forestland,0.43472570035232844,1599.92,1599.92,0.0,0.0
+2010-2020,West Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,0.112752125,1599.92,663.98,-935.94,-0.01055292238725
+2010-2020,West Imphal,2,1,Cropland,Forestland,Cropland → Forestland,11.52970105667892,449.48,1599.92,1150.44,1.3264229283645699
+2010-2020,West Imphal,2,2,Cropland,Cropland,Cropland → Cropland,34.45041965093441,449.48,449.48,0.0,0.0
+2010-2020,West Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,8.05788744852941,449.48,663.98,214.5,0.17284168577095585
+2010-2020,West Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,0.9066927288449755,449.48,79.09,-370.39,-0.033582991983689046
+2010-2020,West Imphal,2,8,Cropland,Wetland,Cropland → Wetland,0.17106850750612745,449.48,3116.19,2666.71,0.04561900996516652
+2010-2020,West Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,27.39749083794421,663.98,1599.92,935.94,2.5642407574865507
+2010-2020,West Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.48155156392463233,663.98,449.48,-214.5,-0.010329281046183364
+2010-2020,West Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,3.885454961550244,663.98,663.98,0.0,0.0
+2010-2020,West Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.0563770703125,663.98,79.09,-584.89,-0.0032974384655078126
+2010-2020,West Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,40.30253455114888,79.09,1599.92,1520.8300000000002,6.129330362142377
+2010-2020,West Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,279.56696849007375,79.09,449.48,370.39,10.354880945903842
+2010-2020,West Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,16.175775718903186,79.09,663.98,584.89,0.9461049460229284
+2010-2020,West Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,53.47321335422789,79.09,79.09,0.0,0.0
+2010-2020,West Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.1323125175091913,79.09,2580.23,2501.14,0.28320721300429386
+2010-2020,West Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.72982108125,79.09,3116.19,3037.1,0.2216539605864375
+2010-2020,West Imphal,8,1,Wetland,Forestland,Wetland → Forestland,0.7118049875153186,3116.19,1599.92,-1516.27,-0.1079288548419852
+2010-2020,West Imphal,8,2,Wetland,Cropland,Wetland → Cropland,6.766810905346208,3116.19,449.48,-2666.71,-1.8045122309395787
+2010-2020,West Imphal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,1.1425234288602943,3116.19,663.98,-2452.21,-0.2801707377485502
+2010-2020,West Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.0545747721507353,3116.19,2580.23,-535.96,-0.0029249894881908088
+2010-2020,West Imphal,8,8,Wetland,Wetland,Wetland → Wetland,0.39576302521446083,3116.19,3116.19,0.0,0.0
+2010-2020,Bishnupur,2,1,Cropland,Forestland,Cropland → Forestland,8.48790617732843,449.48,1599.92,1150.44,0.9764826782645719
+2010-2020,Bishnupur,2,2,Cropland,Cropland,Cropland → Cropland,26.811425102879898,449.48,449.48,0.0,0.0
+2010-2020,Bishnupur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,3.8074022588541667,449.48,663.98,214.5,0.08166877845242188
+2010-2020,Bishnupur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,0.3249129772518382,449.48,79.09,-370.39,-0.012034451764430834
+2010-2020,Bishnupur,2,6,Cropland,Water bodies,Cropland → Water bodies,0.62242806640625,449.48,2580.23,2130.75,0.13262386024951173
+2010-2020,Bishnupur,2,8,Cropland,Wetland,Cropland → Wetland,0.45094197686887255,449.48,3116.19,2666.71,0.1202531479135991
+2010-2020,Bishnupur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1.7201962287837007,663.98,1599.92,935.94,0.16100004583678168
+2010-2020,Bishnupur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.012444165073529412,663.98,449.48,-214.5,-0.0002669273408272059
+2010-2020,Bishnupur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.12057546980698529,663.98,663.98,0.0,0.0
+2010-2020,Bishnupur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,41.69225959725798,79.09,1599.92,1520.8300000000002,6.340683916329787
+2010-2020,Bishnupur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,239.99752835218968,79.09,449.48,370.39,8.889268452636754
+2010-2020,Bishnupur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,18.752071251608466,79.09,663.98,584.89,1.0967898954353275
+2010-2020,Bishnupur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,19.553796995404415,79.09,79.09,0.0,0.0
+2010-2020,Bishnupur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,5.432876544025738,79.09,2580.23,2501.14,1.3588384839324532
+2010-2020,Bishnupur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,1.0231378931066177,79.09,3116.19,3037.1,0.3107372095154109
+2010-2020,Bishnupur,6,1,Water bodies,Forestland,Water bodies → Forestland,0.16975394140625,2580.23,1599.92,-980.31,-0.01664114862999609
+2010-2020,Bishnupur,6,2,Water bodies,Cropland,Water bodies → Cropland,2.8862439570312493,2580.23,449.48,-2130.75,-0.6149864311444334
+2010-2020,Bishnupur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,3.3955753867187495,2580.23,663.98,-1916.25,-0.6506771334799804
+2010-2020,Bishnupur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.282895734375,2580.23,79.09,-2501.14,-0.07075618370746875
+2010-2020,Bishnupur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,41.714443976562364,2580.23,2580.23,0.0,0.0
+2010-2020,Bishnupur,6,8,Water bodies,Wetland,Water bodies → Wetland,0.056553515625,2580.23,3116.19,535.96,0.0030310422234375
+2010-2020,Bishnupur,8,1,Wetland,Forestland,Wetland → Forestland,5.059152764169729,3116.19,1599.92,-1516.27,-0.7671041561727635
+2010-2020,Bishnupur,8,2,Wetland,Cropland,Wetland → Cropland,26.35063022133887,3116.19,449.48,-2666.71,-7.0269489117546575
+2010-2020,Bishnupur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,19.06707205061275,3116.19,663.98,-2452.21,-4.675646475323309
+2010-2020,Bishnupur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.50944016015625,3116.19,79.09,-3037.1,-0.1547220710410547
+2010-2020,Bishnupur,8,6,Wetland,Water bodies,Wetland → Water bodies,11.094880239568012,3116.19,2580.23,-535.96,-0.5946412013198871
+2010-2020,Bishnupur,8,8,Wetland,Wetland,Wetland → Wetland,1.35715414453125,3116.19,3116.19,0.0,0.0
+2010-2020,Chandel,1,1,Forestland,Forestland,Forestland → Forestland,572.4393418572455,1599.92,1599.92,0.0,0.0
+2010-2020,Chandel,1,2,Forestland,Cropland,Forestland → Cropland,0.6465408706341912,1599.92,449.48,-1150.44,-0.07438064792123988
+2010-2020,Chandel,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,3.1947734360294118,1599.92,663.98,-935.94,-0.2990116249717368
+2010-2020,Chandel,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.4828860700367647,1599.92,79.09,-1520.8300000000002,-0.07343876218940129
+2010-2020,Chandel,2,1,Cropland,Forestland,Cropland → Forestland,234.12778880986536,449.48,1599.92,1150.44,26.934997335842155
+2010-2020,Chandel,2,2,Cropland,Cropland,Cropland → Cropland,21.3000880668505,449.48,449.48,0.0,0.0
+2010-2020,Chandel,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,27.943415827512254,449.48,663.98,214.5,0.5993862695001378
+2010-2020,Chandel,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.4138634698988972,449.48,79.09,-370.39,-0.05236808906158525
+2010-2020,Chandel,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1433.7358963989873,663.98,1599.92,935.94,134.18907748756683
+2010-2020,Chandel,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.661666297487745,663.98,449.48,-214.5,-0.03564274208111213
+2010-2020,Chandel,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,88.11107099563418,663.98,663.98,0.0,0.0
+2010-2020,Chandel,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.696486570526961,663.98,79.09,-584.89,-0.15771480302355143
+2010-2020,Chandel,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.0568510234375,663.98,2580.23,1916.25,0.010894077366210939
+2010-2020,Chandel,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,582.0864127556525,79.09,1599.92,1520.8300000000002,88.52544791111791
+2010-2020,Chandel,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,31.500750902374385,79.09,449.48,370.39,1.166756312673045
+2010-2020,Chandel,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,141.17548045942084,79.09,663.98,584.89,8.257212676591065
+2010-2020,Chandel,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,6.771795429687501,79.09,79.09,0.0,0.0
+2010-2020,Chandel,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.13509115759803922,79.09,2580.23,2501.14,0.033788189791475985
+2010-2020,Chandel,6,1,Water bodies,Forestland,Water bodies → Forestland,3.8347288503523274,2580.23,1599.92,-980.31,-0.3759223039288889
+2010-2020,Chandel,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.05658431640625,2580.23,663.98,-1916.25,-0.010842969631347656
+2010-2020,Chandel,8,1,Wetland,Forestland,Wetland → Forestland,39.80425881629903,3116.19,1599.92,-1516.27,-6.035400351538974
+2010-2020,Chandel,8,2,Wetland,Cropland,Wetland → Cropland,1.2396645468596814,3116.19,449.48,-2666.71,-0.33058258437561816
+2010-2020,Chandel,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.8482970859068628,3116.19,663.98,-2452.21,-0.20802025970316682
+2010-2020,Chandel,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.2612207828125,3116.19,79.09,-3037.1,-0.07933536394798436
+2010-2020,Churachandpur,1,1,Forestland,Forestland,Forestland → Forestland,2024.087433391029,1599.92,1599.92,0.0,0.0
+2010-2020,Churachandpur,1,2,Forestland,Cropland,Forestland → Cropland,1.0784131947610294,1599.92,449.48,-1150.44,-0.12406496757808788
+2010-2020,Churachandpur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,27.988029564200374,1599.92,663.98,-935.94,-2.6195116390317703
+2010-2020,Churachandpur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.26583402127757355,1599.92,79.09,-1520.8300000000002,-0.040428835457957224
+2010-2020,Churachandpur,1,6,Forestland,Water bodies,Forestland → Water bodies,2.7208938497855395,1599.92,2580.23,980.31,0.2667319449883262
+2010-2020,Churachandpur,2,1,Cropland,Forestland,Cropland → Forestland,99.49618546700368,449.48,1599.92,1150.44,11.446439160865973
+2010-2020,Churachandpur,2,2,Cropland,Cropland,Cropland → Cropland,28.604973840655664,449.48,449.48,0.0,0.0
+2010-2020,Churachandpur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,47.4097280347886,449.48,663.98,214.5,1.0169386663462154
+2010-2020,Churachandpur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,2.1792973048406865,449.48,79.09,-370.39,-0.08071899287399419
+2010-2020,Churachandpur,2,6,Cropland,Water bodies,Cropland → Water bodies,0.18700856907169117,449.48,2580.23,2130.75,0.0398468508549506
+2010-2020,Churachandpur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1842.0338681525586,663.98,1599.92,935.94,172.40331785587057
+2010-2020,Churachandpur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,3.7793147071691173,663.98,449.48,-214.5,-0.08106630046877757
+2010-2020,Churachandpur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,211.87876705974256,663.98,663.98,0.0,0.0
+2010-2020,Churachandpur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.9616500280330883,663.98,79.09,-584.89,-0.0562459484896273
+2010-2020,Churachandpur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.06295830788909314,663.98,2580.23,1916.25,0.012064385749247473
+2010-2020,Churachandpur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,229.9375824198991,79.09,1599.92,1520.8300000000002,34.96959734716552
+2010-2020,Churachandpur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,55.11785175456498,79.09,449.48,370.39,2.0415101111373324
+2010-2020,Churachandpur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,98.41983159139086,79.09,663.98,584.89,5.75647752994886
+2010-2020,Churachandpur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,10.891956582123157,79.09,79.09,0.0,0.0
+2010-2020,Churachandpur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,4.168741934911152,79.09,2580.23,2501.14,1.0426607203083678
+2010-2020,Churachandpur,6,1,Water bodies,Forestland,Water bodies → Forestland,2.119868212270221,2580.23,1599.92,-980.31,-0.207812800717062
+2010-2020,Churachandpur,6,2,Water bodies,Cropland,Water bodies → Cropland,0.05667031640625,2580.23,449.48,-2130.75,-0.012075027668261719
+2010-2020,Churachandpur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.11348591015625,2580.23,663.98,-1916.25,-0.021746737533691406
+2010-2020,Churachandpur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,4.394721630315563,2580.23,2580.23,0.0,0.0
+2010-2020,Churachandpur,8,1,Wetland,Forestland,Wetland → Forestland,47.32640501741729,3116.19,1599.92,-1516.27,-7.17596081357593
+2010-2020,Churachandpur,8,2,Wetland,Cropland,Wetland → Cropland,1.4035122942095588,3116.19,449.48,-2666.71,-0.3742760270091573
+2010-2020,Churachandpur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,3.6398465822610295,3116.19,663.98,-2452.21,-0.892566818748632
+2010-2020,Churachandpur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.056574390625,3116.19,79.09,-3037.1,-0.017182208176718748
+2010-2020,Churachandpur,8,6,Wetland,Water bodies,Wetland → Water bodies,0.30343491706495096,3116.19,2580.23,-535.96,-0.016262897815013114
+2010-2020,Senapati,1,1,Forestland,Forestland,Forestland → Forestland,624.0205241534302,1599.92,1599.92,0.0,0.0
+2010-2020,Senapati,1,2,Forestland,Cropland,Forestland → Cropland,0.28077088671875,1599.92,449.48,-1150.44,-0.032301005891671876
+2010-2020,Senapati,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,12.153690866957719,1599.92,663.98,-935.94,-1.1375125430020407
+2010-2020,Senapati,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.2657091998314951,1599.92,79.09,-1520.8300000000002,-0.04040985223797327
+2010-2020,Senapati,2,1,Cropland,Forestland,Cropland → Forestland,90.94599640291057,449.48,1599.92,1150.44,10.462791210176444
+2010-2020,Senapati,2,2,Cropland,Cropland,Cropland → Cropland,60.13814526193323,449.48,449.48,0.0,0.0
+2010-2020,Senapati,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,47.67091949234068,449.48,663.98,214.5,1.0225412231107076
+2010-2020,Senapati,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,3.816260129748775,449.48,79.09,-370.39,-0.14135045894576487
+2010-2020,Senapati,2,6,Cropland,Water bodies,Cropland → Water bodies,1.7248813439644612,449.48,2580.23,2130.75,0.36752909236522757
+2010-2020,Senapati,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1951.3725373524987,663.98,1599.92,935.94,182.63676126096976
+2010-2020,Senapati,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,32.14991694572609,663.98,449.48,-214.5,-0.6896157184858247
+2010-2020,Senapati,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,249.34666193412986,663.98,663.98,0.0,0.0
+2010-2020,Senapati,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,4.989485867723652,663.98,79.09,-584.89,-0.2918300389172887
+2010-2020,Senapati,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.24669678056066174,663.98,2580.23,1916.25,0.04727327057493681
+2010-2020,Senapati,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,188.10421100096514,79.09,1599.92,1520.8300000000002,28.607452721659786
+2010-2020,Senapati,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,91.47655138370098,79.09,449.48,370.39,3.3881999867009003
+2010-2020,Senapati,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,105.47803673118872,79.09,663.98,584.89,6.169304890370498
+2010-2020,Senapati,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,13.052060745465687,79.09,79.09,0.0,0.0
+2010-2020,Senapati,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.9746417530484068,79.09,2580.23,2501.14,0.49388554742194923
+2010-2020,Senapati,6,1,Water bodies,Forestland,Water bodies → Forestland,3.7250848853247547,2580.23,1599.92,-980.31,-0.36517379639327097
+2010-2020,Senapati,8,1,Wetland,Forestland,Wetland → Forestland,0.5523267237591912,3116.19,1599.92,-1516.27,-0.08374764414343489
+2010-2020,Senapati,8,2,Wetland,Cropland,Wetland → Cropland,0.2650316061427696,3116.19,449.48,-2666.71,-0.07067624344169852
+2010-2020,Senapati,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.010157005055147059,3116.19,663.98,-2452.21,-0.002490710936628217
+2010-2020,Tamenglong,1,1,Forestland,Forestland,Forestland → Forestland,3150.9377388536805,1599.92,1599.92,0.0,0.0
+2010-2020,Tamenglong,1,2,Forestland,Cropland,Forestland → Cropland,1.8947406725183824,1599.92,449.48,-1150.44,-0.21797854592920482
+2010-2020,Tamenglong,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,34.94147783498774,1599.92,663.98,-935.94,-3.2703126764878427
+2010-2020,Tamenglong,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,2.477298471568628,1599.92,79.09,-1520.8300000000002,-0.3767549834515717
+2010-2020,Tamenglong,1,6,Forestland,Water bodies,Forestland → Water bodies,0.554668718872549,1599.92,2580.23,980.31,0.05437472917979484
+2010-2020,Tamenglong,2,1,Cropland,Forestland,Cropland → Forestland,11.607366000428923,449.48,1599.92,1150.44,1.3353578141533453
+2010-2020,Tamenglong,2,2,Cropland,Cropland,Cropland → Cropland,8.809633697089456,449.48,449.48,0.0,0.0
+2010-2020,Tamenglong,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,1.6888310858762254,449.48,663.98,214.5,0.03622542679204503
+2010-2020,Tamenglong,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,0.7654268356311275,449.48,79.09,-370.39,-0.028350644564941328
+2010-2020,Tamenglong,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,831.4292854786917,663.98,1599.92,935.94,77.81679254509267
+2010-2020,Tamenglong,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,4.4932093210324755,663.98,449.48,-214.5,-0.0963793399361466
+2010-2020,Tamenglong,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,73.20171895173101,663.98,663.98,0.0,0.0
+2010-2020,Tamenglong,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.2664522013480393,663.98,79.09,-584.89,-0.13256252280464548
+2010-2020,Tamenglong,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,39.47080430672488,79.09,1599.92,1520.8300000000002,6.002838331379641
+2010-2020,Tamenglong,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,6.495018735462623,79.09,449.48,370.39,0.2405689989428001
+2010-2020,Tamenglong,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,4.814105373422181,79.09,663.98,584.89,0.28157220918608994
+2010-2020,Tamenglong,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,2.5715680657015936,79.09,79.09,0.0,0.0
+2010-2020,Tamenglong,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.33930715624999996,79.09,2580.23,2501.14,0.08486547007831248
+2010-2020,Tamenglong,6,1,Water bodies,Forestland,Water bodies → Forestland,7.7477626343749995,2580.23,1599.92,-980.31,-0.7595209188104154
+2010-2020,Tamenglong,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.1131010625,2580.23,2580.23,0.0,0.0
+2010-2020,Tamenglong,8,1,Wetland,Forestland,Wetland → Forestland,7.436843427251839,3116.19,1599.92,-1516.27,-1.1276262583439145
+2010-2020,Tamenglong,8,2,Wetland,Cropland,Wetland → Cropland,1.0936315136642156,3116.19,449.48,-2666.71,-0.29163980938035006
+2010-2020,Tamenglong,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.38471673345588236,3116.19,663.98,-2452.21,-0.09434062209478494
+2010-2020,Tamenglong,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.22556843359375,3116.19,79.09,-3037.1,-0.06850738896675782
+2010-2020,Tamenglong,8,6,Wetland,Water bodies,Wetland → Water bodies,0.05643249609375,3116.19,2580.23,-535.96,-0.003024556060640625
+2010-2020,Thoubal,1,1,Forestland,Forestland,Forestland → Forestland,0.11313983984375,1599.92,1599.92,0.0,0.0
+2010-2020,Thoubal,2,1,Cropland,Forestland,Cropland → Forestland,19.26815944618566,449.48,1599.92,1150.44,2.216686135326983
+2010-2020,Thoubal,2,2,Cropland,Cropland,Cropland → Cropland,70.19137646011016,449.48,449.48,0.0,0.0
+2010-2020,Thoubal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,10.308526936856618,449.48,663.98,214.5,0.22111790279557444
+2010-2020,Thoubal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.8603274786917892,449.48,79.09,-370.39,-0.06890466948326517
+2010-2020,Thoubal,2,6,Cropland,Water bodies,Cropland → Water bodies,0.22643996093750002,449.48,2580.23,2130.75,0.04824869467675781
+2010-2020,Thoubal,2,8,Cropland,Wetland,Cropland → Wetland,0.8488788242187499,449.48,3116.19,2666.71,0.22637136493323826
+2010-2020,Thoubal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,4.462706339154411,663.98,1599.92,935.94,0.417682537106818
+2010-2020,Thoubal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.5078881670343137,663.98,663.98,0.0,0.0
+2010-2020,Thoubal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.1579589382352941,663.98,79.09,-584.89,-0.009238860338444118
+2010-2020,Thoubal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,86.65055054469971,79.09,1599.92,1520.8300000000002,13.178075678489568
+2010-2020,Thoubal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,365.08671529880485,79.09,449.48,370.39,13.522446847952432
+2010-2020,Thoubal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,69.44456111674324,79.09,663.98,584.89,4.061742935157196
+2010-2020,Thoubal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,34.70478072166057,79.09,79.09,0.0,0.0
+2010-2020,Thoubal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,2.26406495703125,79.09,2580.23,2501.14,0.5662743426629141
+2010-2020,Thoubal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.3768002031250006,79.09,3116.19,3037.1,0.7218579896910939
+2010-2020,Thoubal,8,1,Wetland,Forestland,Wetland → Forestland,0.7922883906249999,3116.19,1599.92,-1516.27,-0.12013231180529685
+2010-2020,Thoubal,8,2,Wetland,Cropland,Wetland → Cropland,36.387557587009816,3116.19,449.48,-2666.71,-9.703506369285494
+2010-2020,Thoubal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,5.094912203125,3116.19,663.98,-2452.21,-1.2493794653625159
+2010-2020,Thoubal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.2830187421875,3116.19,79.09,-3037.1,-0.08595562218976562
+2010-2020,Thoubal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.5098633476562501,3116.19,2580.23,-535.96,-0.027326635980984382
+2010-2020,Thoubal,8,8,Wetland,Wetland,Wetland → Wetland,2.4332535976562517,3116.19,3116.19,0.0,0.0
+2010-2020,Ukhrul,1,1,Forestland,Forestland,Forestland → Forestland,1041.3125571569874,1599.92,1599.92,0.0,0.0
+2010-2020,Ukhrul,1,2,Forestland,Cropland,Forestland → Cropland,0.3508330809895833,1599.92,449.48,-1150.44,-0.04036124096936563
+2010-2020,Ukhrul,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,9.485301710094976,1599.92,663.98,-935.94,-0.8877673282546292
+2010-2020,Ukhrul,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.31723606472120097,1599.92,79.09,-1520.8300000000002,-0.04824621243099441
+2010-2020,Ukhrul,1,6,Forestland,Water bodies,Forestland → Water bodies,0.06687513509497549,1599.92,2580.23,980.31,0.006555836368495542
+2010-2020,Ukhrul,2,1,Cropland,Forestland,Cropland → Forestland,57.35026044125308,449.48,1599.92,1150.44,6.597803362203519
+2010-2020,Ukhrul,2,2,Cropland,Cropland,Cropland → Cropland,6.743015870909926,449.48,449.48,0.0,0.0
+2010-2020,Ukhrul,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,4.711429019209558,449.48,663.98,214.5,0.10106015246204503
+2010-2020,Ukhrul,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,1.4951697344362744,449.48,79.09,-370.39,-0.05537959179378517
+2010-2020,Ukhrul,2,6,Cropland,Water bodies,Cropland → Water bodies,0.02501701165747549,449.48,2580.23,2130.75,0.00533049975891659
+2010-2020,Ukhrul,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,2703.0389840674948,663.98,1599.92,935.94,252.9882306748131
+2010-2020,Ukhrul,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,18.466288974969363,663.98,449.48,-214.5,-0.39610189851309285
+2010-2020,Ukhrul,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,123.8283827393995,663.98,663.98,0.0,0.0
+2010-2020,Ukhrul,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,3.785320873207721,663.98,79.09,-584.89,-0.22139963255304637
+2010-2020,Ukhrul,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.03521347247242647,663.98,2580.23,1916.25,0.006747781662528722
+2010-2020,Ukhrul,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,314.075213821538,79.09,1599.92,1520.8300000000002,47.76550074362097
+2010-2020,Ukhrul,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,24.836811636734062,79.09,449.48,370.39,0.9199306662129929
+2010-2020,Ukhrul,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,70.58320275574448,79.09,663.98,584.89,4.128340945980739
+2010-2020,Ukhrul,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,8.74648514083946,79.09,79.09,0.0,0.0
+2010-2020,Ukhrul,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.04489304276960785,79.09,2580.23,2501.14,0.011228378499277696
+2010-2020,Ukhrul,6,1,Water bodies,Forestland,Water bodies → Forestland,10.810869364613971,2580.23,1599.92,-980.31,-1.059800334682472
+2010-2020,Ukhrul,8,1,Wetland,Forestland,Wetland → Forestland,15.121922893091298,3116.19,1599.92,-1516.27,-2.2928918025107543
+2010-2020,Ukhrul,8,2,Wetland,Cropland,Wetland → Cropland,0.6241856775582109,3116.19,449.48,-2666.71,-0.16645221882012565
+2010-2020,Ukhrul,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.28067466530330887,3116.19,663.98,-2452.21,-0.0688273221003427
+2010-2020,Ukhrul,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.05615997265625,3116.19,79.09,-3037.1,-0.017056345295429688
+2010-2020,Ukhrul,8,6,Wetland,Water bodies,Wetland → Water bodies,0.055437120220588235,3116.19,2580.23,-535.96,-0.0029712078953426473
+2020-2024,East Imphal,1,1,Forestland,Forestland,Forestland → Forestland,242.65706536294468,1599.92,1599.92,0.0,0.0
+2020-2024,East Imphal,1,2,Forestland,Cropland,Forestland → Cropland,6.231403132169119,1599.92,449.48,-1150.44,-0.7168855419372642
+2020-2024,East Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,3.376301880147058,1599.92,663.98,-935.94,-0.3160015981704838
+2020-2024,East Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,24.937262786902583,1599.92,79.09,-1520.8300000000002,-3.792533736420506
+2020-2024,East Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,1.4976674986672796,1599.92,2580.23,980.31,0.14681784256185207
+2020-2024,East Imphal,1,8,Forestland,Wetland,Forestland → Wetland,0.16942289453124998,1599.92,3116.19,1516.27,0.025689085229089845
+2020-2024,East Imphal,2,1,Cropland,Forestland,Cropland → Forestland,43.910239456908705,449.48,1599.92,1150.44,5.051609588080606
+2020-2024,East Imphal,2,2,Cropland,Cropland,Cropland → Cropland,84.50305443567717,449.48,449.48,0.0,0.0
+2020-2024,East Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,62.590078317478486,449.48,663.98,214.5,1.3425571799099136
+2020-2024,East Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,46.92514984001223,449.48,79.09,-370.39,-1.738060624924213
+2020-2024,East Imphal,2,6,Cropland,Water bodies,Cropland → Water bodies,1.5155066393995098,449.48,2580.23,2130.75,0.32291657719005057
+2020-2024,East Imphal,2,8,Cropland,Wetland,Cropland → Wetland,8.411486706969972,449.48,3116.19,2666.71,2.2430995716343896
+2020-2024,East Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,26.706781726516535,663.98,1599.92,935.94,2.499594528911589
+2020-2024,East Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.9095670271139706,663.98,449.48,-214.5,-0.01951021273159467
+2020-2024,East Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,3.8257550888633576,663.98,663.98,0.0,0.0
+2020-2024,East Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,1.8477011369025735,663.98,79.09,-584.89,-0.10807019179629462
+2020-2024,East Imphal,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.0619366724877451,663.98,2580.23,1916.25,0.011868614865464155
+2020-2024,East Imphal,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.11290516796875,663.98,3116.19,2452.21,0.027686718194464843
+2020-2024,East Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,1.2303094128216912,79.09,1599.92,1520.8300000000002,0.18710914643016124
+2020-2024,East Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.9196162459558825,79.09,449.48,370.39,0.03406166613395993
+2020-2024,East Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.22587139453125,79.09,663.98,584.89,0.013210991994738278
+2020-2024,East Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,34.33182802550546,79.09,79.09,0.0,0.0
+2020-2024,East Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.35868219191176465,79.09,2580.23,2501.14,0.0897114377478191
+2020-2024,East Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.11299121484374999,79.09,3116.19,3037.1,0.03431656186019531
+2020-2024,East Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.28560079186580883,2580.23,1599.92,-980.31,-0.027997731227397103
+2020-2024,East Imphal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.05647965234375,2580.23,449.48,-2130.75,-0.012034401923144531
+2020-2024,East Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.05648966015625,2580.23,79.09,-2501.14,-0.014128854860320313
+2020-2024,East Imphal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.3875018336397059,2580.23,2580.23,0.0,0.0
+2020-2024,West Imphal,1,1,Forestland,Forestland,Forestland → Forestland,47.77216120597429,1599.92,1599.92,0.0,0.0
+2020-2024,West Imphal,1,2,Forestland,Cropland,Forestland → Cropland,2.369902529365809,1599.92,449.48,-1150.44,-0.27264306658836013
+2020-2024,West Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1.1539731591452205,1599.92,663.98,-935.94,-0.10800496385703777
+2020-2024,West Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,25.036698711289823,1599.92,79.09,-1520.8300000000002,-3.8076562501090905
+2020-2024,West Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.78269088515625,1599.92,2580.23,980.31,0.07672797016275235
+2020-2024,West Imphal,1,8,Forestland,Wetland,Forestland → Wetland,3.2608306427083336,1599.92,3116.19,1516.27,0.4944299678619365
+2020-2024,West Imphal,2,1,Cropland,Forestland,Cropland → Forestland,52.92995584981618,449.48,1599.92,1150.44,6.0892738407862534
+2020-2024,West Imphal,2,2,Cropland,Cropland,Cropland → Cropland,126.67623907348334,449.48,449.48,0.0,0.0
+2020-2024,West Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,21.267025552527564,449.48,663.98,214.5,0.45617769810171616
+2020-2024,West Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,67.95856914468439,449.48,79.09,-370.39,-2.517117442549965
+2020-2024,West Imphal,2,6,Cropland,Water bodies,Cropland → Water bodies,3.7386171091758578,449.48,2580.23,2130.75,0.7966058405376458
+2020-2024,West Imphal,2,8,Cropland,Wetland,Cropland → Wetland,48.695343880591324,449.48,3116.19,2666.71,12.985636047981169
+2020-2024,West Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,15.245854413771443,663.98,1599.92,935.94,1.4269204980025247
+2020-2024,West Imphal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.8957544797947304,663.98,449.48,-214.5,-0.01921393359159697
+2020-2024,West Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,2.484915783103554,663.98,663.98,0.0,0.0
+2020-2024,West Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,4.99161364263174,663.98,79.09,-584.89,-0.2919544903438878
+2020-2024,West Imphal,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.56483861328125,663.98,2580.23,1916.25,0.10823719927001953
+2020-2024,West Imphal,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,5.191416750260416,663.98,3116.19,2452.21,1.2730444069156095
+2020-2024,West Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,1.6951103487591912,79.09,1599.92,1520.8300000000002,0.2577974671703441
+2020-2024,West Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,2.081305580652573,79.09,449.48,370.39,0.07708947740179065
+2020-2024,West Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.28216211328125,79.09,663.98,584.89,0.016503379843707033
+2020-2024,West Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,47.25410222573527,79.09,79.09,0.0,0.0
+2020-2024,West Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.07310047265625,79.09,2580.23,2501.14,0.26839745161794526
+2020-2024,West Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.0505024123008586,79.09,3116.19,3037.1,0.6227580876398937
+2020-2024,West Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.11307502734375,2580.23,79.09,-2501.14,-0.028281647389054684
+2020-2024,West Imphal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.22617519140625,2580.23,2580.23,0.0,0.0
+2020-2024,West Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.8476370709099266,2580.23,3116.19,535.96,0.04542995645248843
+2020-2024,West Imphal,8,1,Wetland,Forestland,Wetland → Forestland,0.698993260523897,3116.19,1599.92,-1516.27,-0.10598625111345693
+2020-2024,West Imphal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.3573731220128677,3116.19,663.98,-2452.21,-0.08763539435311743
+2020-2024,West Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.05647464453125,3116.19,2580.23,-535.96,-0.0030268150482968756
+2020-2024,West Imphal,8,8,Wetland,Wetland,Wetland → Wetland,0.18381158690257354,3116.19,3116.19,0.0,0.0
+2020-2024,Bishnupur,1,1,Forestland,Forestland,Forestland → Forestland,21.852378143995097,1599.92,1599.92,0.0,0.0
+2020-2024,Bishnupur,1,2,Forestland,Cropland,Forestland → Cropland,1.9499529799019606,1599.92,449.48,-1150.44,-0.22433039061984117
+2020-2024,Bishnupur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1.4987880595588234,1599.92,663.98,-935.94,-0.14027756964634855
+2020-2024,Bishnupur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,18.861054486718746,1599.92,79.09,-1520.8300000000002,-2.8684457495036475
+2020-2024,Bishnupur,1,6,Forestland,Water bodies,Forestland → Water bodies,1.70696776015625,1599.92,2580.23,980.31,0.16733575649587734
+2020-2024,Bishnupur,1,8,Forestland,Wetland,Forestland → Wetland,11.260127278615196,1599.92,3116.19,1516.27,1.7073393188745865
+2020-2024,Bishnupur,2,1,Cropland,Forestland,Cropland → Forestland,49.55882364966298,449.48,1599.92,1150.44,5.701445307951828
+2020-2024,Bishnupur,2,2,Cropland,Cropland,Cropland → Cropland,100.87316349134505,449.48,449.48,0.0,0.0
+2020-2024,Bishnupur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,29.48027950718444,449.48,663.98,214.5,0.6323519954291063
+2020-2024,Bishnupur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,44.832135210110295,449.48,79.09,-370.39,-1.6605374560472752
+2020-2024,Bishnupur,2,6,Cropland,Water bodies,Cropland → Water bodies,8.222981051164215,449.48,2580.23,2130.75,1.7521116874768152
+2020-2024,Bishnupur,2,8,Cropland,Wetland,Cropland → Wetland,63.090888889047164,449.48,3116.19,2666.71,16.824510430931095
+2020-2024,Bishnupur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,19.853181589889715,663.98,1599.92,935.94,1.858138677724138
+2020-2024,Bishnupur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.47558078125,663.98,449.48,-214.5,-0.010201207757812499
+2020-2024,Bishnupur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,4.283655092264095,663.98,663.98,0.0,0.0
+2020-2024,Bishnupur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,1.1227405893535538,663.98,79.09,-584.89,-0.0656679743307
+2020-2024,Bishnupur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,3.6223657265625,663.98,2580.23,1916.25,0.6941358323525391
+2020-2024,Bishnupur,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,15.785172638281251,663.98,3116.19,2452.21,3.870855819531967
+2020-2024,Bishnupur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,0.5314363715992647,79.09,1599.92,1520.8300000000002,0.08082243770193098
+2020-2024,Bishnupur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,1.5473182431985293,79.09,449.48,370.39,0.05731112040983033
+2020-2024,Bishnupur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.26831283272058826,79.09,663.98,584.89,0.015693349272994487
+2020-2024,Bishnupur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,14.803702460033705,79.09,79.09,0.0,0.0
+2020-2024,Bishnupur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.5845774912071078,79.09,2580.23,2501.14,0.14621101463577454
+2020-2024,Bishnupur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.935698468428309,79.09,3116.19,3037.1,0.8916009818463616
+2020-2024,Bishnupur,6,1,Water bodies,Forestland,Water bodies → Forestland,1.0754160820312497,2580.23,1599.92,-980.31,-0.10542411393760544
+2020-2024,Bishnupur,6,2,Water bodies,Cropland,Water bodies → Cropland,0.0566377734375,2580.23,449.48,-2130.75,-0.012068093575195312
+2020-2024,Bishnupur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.39610096484375,2580.23,663.98,-1916.25,-0.07590284738818359
+2020-2024,Bishnupur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,32.0923771367187,2580.23,2580.23,0.0,0.0
+2020-2024,Bishnupur,6,8,Water bodies,Wetland,Water bodies → Wetland,25.244096869531226,2580.23,3116.19,535.96,1.3529826158193958
+2020-2024,Bishnupur,8,1,Wetland,Forestland,Wetland → Forestland,0.7144068651654412,3116.19,1599.92,-1516.27,-0.10832336974444035
+2020-2024,Bishnupur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.8301631385876226,3116.19,663.98,-2452.21,-0.2035734350075954
+2020-2024,Bishnupur,8,6,Wetland,Water bodies,Wetland → Water bodies,0.16967346875,3116.19,2580.23,-535.96,-0.009093819231125
+2020-2024,Bishnupur,8,8,Wetland,Wetland,Wetland → Wetland,1.1735440576286766,3116.19,3116.19,0.0,0.0
+2020-2024,Chandel,1,1,Forestland,Forestland,Forestland → Forestland,2830.897877853236,1599.92,1599.92,0.0,0.0
+2020-2024,Chandel,1,2,Forestland,Cropland,Forestland → Cropland,3.1225004720281864,1599.92,449.48,-1150.44,-0.35922494430401064
+2020-2024,Chandel,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,21.033374812346814,1599.92,663.98,-935.94,-1.9685976821867879
+2020-2024,Chandel,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,11.130304071093748,1599.92,79.09,-1520.8300000000002,-1.6927300340441507
+2020-2024,Chandel,1,6,Forestland,Water bodies,Forestland → Water bodies,0.17100189612438726,1599.92,2580.23,980.31,0.016763486878969804
+2020-2024,Chandel,2,1,Cropland,Forestland,Cropland → Forestland,23.910834732689953,449.48,1599.92,1150.44,2.750798070987583
+2020-2024,Chandel,2,2,Cropland,Cropland,Cropland → Cropland,12.544003367693021,449.48,449.48,0.0,0.0
+2020-2024,Chandel,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,9.430960000980393,449.48,663.98,214.5,0.20229409202102944
+2020-2024,Chandel,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,9.821628638556987,449.48,79.09,-370.39,-0.36378330314351226
+2020-2024,Chandel,2,6,Cropland,Water bodies,Cropland → Water bodies,0.6513176650428921,449.48,2580.23,2130.75,0.13877951147901424
+2020-2024,Chandel,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,228.56666945781248,663.98,1599.92,935.94,21.392468861234505
+2020-2024,Chandel,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.7893301674479167,663.98,449.48,-214.5,-0.01693113209175781
+2020-2024,Chandel,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,30.682791960324757,663.98,663.98,0.0,0.0
+2020-2024,Chandel,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,1.1201514786305147,663.98,79.09,-584.89,-0.06551653983362017
+2020-2024,Chandel,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.1753634386795343,663.98,2580.23,1916.25,0.03360401893696576
+2020-2024,Chandel,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,5.510195772334559,79.09,1599.92,1520.8300000000002,0.8380071036439569
+2020-2024,Chandel,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.3783096637101716,79.09,449.48,370.39,0.014012211634161045
+2020-2024,Chandel,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.6019327567248774,79.09,663.98,584.89,0.03520644500808136
+2020-2024,Chandel,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,4.944237395067401,79.09,79.09,0.0,0.0
+2020-2024,Chandel,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.19157673512561274,79.09,2580.23,2501.14,0.0479160235292075
+2020-2024,Chandel,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.05674784375,2580.23,79.09,-2501.14,-0.0141934301916875
+2020-2024,Chandel,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.13519433728553923,2580.23,2580.23,0.0,0.0
+2020-2024,Churachandpur,1,1,Forestland,Forestland,Forestland → Forestland,4208.356932066708,1599.92,1599.92,0.0,0.0
+2020-2024,Churachandpur,1,2,Forestland,Cropland,Forestland → Cropland,3.377261314200367,1599.92,449.48,-1150.44,-0.388533650630867
+2020-2024,Churachandpur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,13.25792706973039,1599.92,663.98,-935.94,-1.2408624261643464
+2020-2024,Churachandpur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,14.659916738893996,1599.92,79.09,-1520.8300000000002,-2.229524117401216
+2020-2024,Churachandpur,1,6,Forestland,Water bodies,Forestland → Water bodies,7.2323972117493875,1599.92,2580.23,980.31,0.7089991310650041
+2020-2024,Churachandpur,2,1,Cropland,Forestland,Cropland → Forestland,32.77865776775428,449.48,1599.92,1150.44,3.770987904233524
+2020-2024,Churachandpur,2,2,Cropland,Cropland,Cropland → Cropland,14.59657649050245,449.48,449.48,0.0,0.0
+2020-2024,Churachandpur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,17.611562348253674,449.48,663.98,214.5,0.37776801237004126
+2020-2024,Churachandpur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,23.364983406096822,449.48,79.09,-370.39,-0.8654156203784201
+2020-2024,Churachandpur,2,6,Cropland,Water bodies,Cropland → Water bodies,1.6734114828737745,449.48,2580.23,2130.75,0.3565621517133295
+2020-2024,Churachandpur,2,8,Cropland,Wetland,Cropland → Wetland,0.021118337009803922,449.48,3116.19,2666.71,0.005631648048741422
+2020-2024,Churachandpur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,369.5704792932601,663.98,1599.92,935.94,34.58957943897339
+2020-2024,Churachandpur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.51062573828125,663.98,449.48,-214.5,-0.010952922086132815
+2020-2024,Churachandpur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,12.965020695955882,663.98,663.98,0.0,0.0
+2020-2024,Churachandpur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,5.752098285370711,663.98,79.09,-584.89,-0.3364344766130475
+2020-2024,Churachandpur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.6757618542892156,663.98,2580.23,1916.25,0.12949286532817095
+2020-2024,Churachandpur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,2.0207674297181377,79.09,1599.92,1520.8300000000002,0.30732437301382354
+2020-2024,Churachandpur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.5653141232996323,79.09,449.48,370.39,0.020938669812895078
+2020-2024,Churachandpur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.12799744623161766,79.09,663.98,584.89,0.007486442632641085
+2020-2024,Churachandpur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,11.395416816406243,79.09,79.09,0.0,0.0
+2020-2024,Churachandpur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.24581651124387255,79.09,2580.23,2501.14,0.06148215089324993
+2020-2024,Churachandpur,6,1,Water bodies,Forestland,Water bodies → Forestland,3.7636929222426474,2580.23,1599.92,-980.31,-0.368958580860369
+2020-2024,Churachandpur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.0567243515625,2580.23,663.98,-1916.25,-0.010869803868164062
+2020-2024,Churachandpur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.11347220703125,2580.23,79.09,-2501.14,-0.02838098758941406
+2020-2024,Churachandpur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,7.961861559666055,2580.23,2580.23,0.0,0.0
+2020-2024,Senapati,1,1,Forestland,Forestland,Forestland → Forestland,2771.71364302882,1599.92,1599.92,0.0,0.0
+2020-2024,Senapati,1,2,Forestland,Cropland,Forestland → Cropland,2.4522994408088237,1599.92,449.48,-1150.44,-0.2821223368684104
+2020-2024,Senapati,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,46.43552388468139,1599.92,663.98,-935.94,-4.346086422462871
+2020-2024,Senapati,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,36.20829842959559,1599.92,79.09,-1520.8300000000002,-5.506666650068186
+2020-2024,Senapati,1,6,Forestland,Water bodies,Forestland → Water bodies,0.4485481613970588,1599.92,2580.23,980.31,0.04397162480991506
+2020-2024,Senapati,1,8,Forestland,Wetland,Forestland → Wetland,0.16336337454044117,1599.92,3116.19,1516.27,0.024770298391443474
+2020-2024,Senapati,2,1,Cropland,Forestland,Cropland → Forestland,79.54776770415134,449.48,1599.92,1150.44,9.151493387756387
+2020-2024,Senapati,2,2,Cropland,Cropland,Cropland → Cropland,23.682023772441784,449.48,449.48,0.0,0.0
+2020-2024,Senapati,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,50.992651850367636,449.48,663.98,214.5,1.0937923821903859
+2020-2024,Senapati,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,26.845903705484066,449.48,79.09,-370.39,-0.9943454273474244
+2020-2024,Senapati,2,6,Cropland,Water bodies,Cropland → Water bodies,2.2662818318321074,449.48,2580.23,2130.75,0.4828880013176263
+2020-2024,Senapati,2,8,Cropland,Wetland,Cropland → Wetland,1.0006662261642156,449.48,3116.19,2666.71,0.2668486631974376
+2020-2024,Senapati,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,342.6269565007047,663.98,1599.92,935.94,32.06782736672696
+2020-2024,Senapati,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.545571784865196,663.98,449.48,-214.5,-0.03315251478535846
+2020-2024,Senapati,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,58.12817067605698,663.98,663.98,0.0,0.0
+2020-2024,Senapati,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,8.995936715196079,663.98,79.09,-584.89,-0.5261633425351034
+2020-2024,Senapati,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,3.090774669791667,663.98,2580.23,1916.25,0.5922696960988282
+2020-2024,Senapati,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.11238464453125,663.98,3116.19,2452.21,0.027559074916597655
+2020-2024,Senapati,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,7.833226227022059,79.09,1599.92,1520.8300000000002,1.191300544284196
+2020-2024,Senapati,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,1.259797287009804,79.09,449.48,370.39,0.04666163171355613
+2020-2024,Senapati,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,2.179523476593137,79.09,663.98,584.89,0.127478148622456
+2020-2024,Senapati,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,9.845304020634192,79.09,79.09,0.0,0.0
+2020-2024,Senapati,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.9494772205729166,79.09,2580.23,2501.14,0.23747754554637443
+2020-2024,Senapati,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.0561877109375,79.09,3116.19,3037.1,0.017064769688828123
+2020-2024,Senapati,6,1,Water bodies,Forestland,Water bodies → Forestland,0.33877969531249996,2580.23,1599.92,-980.31,-0.03321091231117968
+2020-2024,Senapati,6,6,Water bodies,Water bodies,Water bodies → Water bodies,3.6074401822610294,2580.23,2580.23,0.0,0.0
+2020-2024,Tamenglong,1,1,Forestland,Forestland,Forestland → Forestland,4005.63108454446,1599.92,1599.92,0.0,0.0
+2020-2024,Tamenglong,1,2,Forestland,Cropland,Forestland → Cropland,3.0220023414368873,1599.92,449.48,-1150.44,-0.3476632373682652
+2020-2024,Tamenglong,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,12.486290583210785,1599.92,663.98,-935.94,-1.1686418808450303
+2020-2024,Tamenglong,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,21.78386808844975,1599.92,79.09,-1520.8300000000002,-3.3129560104957037
+2020-2024,Tamenglong,1,6,Forestland,Water bodies,Forestland → Water bodies,6.586360051960786,1599.92,2580.23,980.31,0.6456674622537678
+2020-2024,Tamenglong,2,1,Cropland,Forestland,Cropland → Forestland,7.3631071178462015,449.48,1599.92,1150.44,0.8470812952654985
+2020-2024,Tamenglong,2,2,Cropland,Cropland,Cropland → Cropland,5.305729163128063,449.48,449.48,0.0,0.0
+2020-2024,Tamenglong,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,5.947970908700981,449.48,663.98,214.5,0.12758397599163604
+2020-2024,Tamenglong,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,3.204445261090686,449.48,79.09,-370.39,-0.11868944802553792
+2020-2024,Tamenglong,2,6,Cropland,Water bodies,Cropland → Water bodies,0.9656437827818627,449.48,2580.23,2130.75,0.20575454901624537
+2020-2024,Tamenglong,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,103.95096823935356,663.98,1599.92,935.94,9.729186921394058
+2020-2024,Tamenglong,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.5459725009650734,663.98,449.48,-214.5,-0.011711110145700827
+2020-2024,Tamenglong,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,8.752680699571078,663.98,663.98,0.0,0.0
+2020-2024,Tamenglong,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,1.6163261361366419,663.98,79.09,-584.89,-0.09453729937649605
+2020-2024,Tamenglong,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.16931623046875,663.98,2580.23,1916.25,0.03244522266357422
+2020-2024,Tamenglong,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,4.240861545680147,79.09,1599.92,1520.8300000000002,0.6449629464516738
+2020-2024,Tamenglong,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.3710769672640931,79.09,449.48,370.39,0.013744319790494742
+2020-2024,Tamenglong,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.6191975979473039,79.09,663.98,584.89,0.036216248306339856
+2020-2024,Tamenglong,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,2.595487093749999,79.09,79.09,0.0,0.0
+2020-2024,Tamenglong,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.48499938586090685,79.09,2580.23,2501.14,0.12130513639521485
+2020-2024,Tamenglong,6,1,Water bodies,Forestland,Water bodies → Forestland,0.4125059242953431,2580.23,1599.92,-980.31,-0.04043836826459678
+2020-2024,Tamenglong,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.6510035094209559,2580.23,2580.23,0.0,0.0
+2020-2024,Thoubal,1,1,Forestland,Forestland,Forestland → Forestland,84.97765646078426,1599.92,1599.92,0.0,0.0
+2020-2024,Thoubal,1,2,Forestland,Cropland,Forestland → Cropland,1.6189097954197305,1599.92,449.48,-1150.44,-0.1862458585042675
+2020-2024,Thoubal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1.3144297007965688,1599.92,663.98,-935.94,-0.12302273341635407
+2020-2024,Thoubal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,19.283969300061276,1599.92,79.09,-1520.8300000000002,-2.9327639030612196
+2020-2024,Thoubal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.7914895135263481,1599.92,2580.23,980.31,0.07759050850050142
+2020-2024,Thoubal,1,8,Forestland,Wetland,Forestland → Wetland,3.3003897899203425,1599.92,3116.19,1516.27,0.5004282026762518
+2020-2024,Thoubal,2,1,Cropland,Forestland,Cropland → Forestland,70.1735367898592,449.48,1599.92,1150.44,8.073044366452562
+2020-2024,Thoubal,2,2,Cropland,Cropland,Cropland → Cropland,144.83527208651947,449.48,449.48,0.0,0.0
+2020-2024,Thoubal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,57.38918912576598,449.48,663.98,214.5,1.2309981067476803
+2020-2024,Thoubal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,78.12610943128064,449.48,79.09,-370.39,-2.8937129672252033
+2020-2024,Thoubal,2,6,Cropland,Water bodies,Cropland → Water bodies,9.80755075125613,449.48,2580.23,2130.75,2.0897438763239
+2020-2024,Thoubal,2,8,Cropland,Wetland,Cropland → Wetland,111.33399116124362,449.48,3116.19,2666.71,29.68954675696
+2020-2024,Thoubal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,64.41738996894914,663.98,1599.92,935.94,6.029081196753826
+2020-2024,Thoubal,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.767583918458946,663.98,449.48,-214.5,-0.016464675050944393
+2020-2024,Thoubal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,11.471361564338237,663.98,663.98,0.0,0.0
+2020-2024,Thoubal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.738115712178309,663.98,79.09,-584.89,-0.1601496498895971
+2020-2024,Thoubal,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.5093770390625,663.98,2580.23,1916.25,0.09760937511035157
+2020-2024,Thoubal,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,5.45206022077206,663.98,3116.19,2452.21,1.3369596593979454
+2020-2024,Thoubal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,1.6185438840992648,79.09,1599.92,1520.8300000000002,0.2461530095254685
+2020-2024,Thoubal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,2.0090921196691176,79.09,449.48,370.39,0.07441476302042445
+2020-2024,Thoubal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,0.4233338701133579,79.09,663.98,584.89,0.02476037472906019
+2020-2024,Thoubal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,30.68093960799635,79.09,79.09,0.0,0.0
+2020-2024,Thoubal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.2633771556985294,79.09,2580.23,2501.14,0.31598831392038196
+2020-2024,Thoubal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,1.0107992431985293,79.09,3116.19,3037.1,0.30698983815182534
+2020-2024,Thoubal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.11324680859375,2580.23,1599.92,-980.31,-0.011101697893253906
+2020-2024,Thoubal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.05660315625,2580.23,449.48,-2130.75,-0.01206071751796875
+2020-2024,Thoubal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.11330811328125,2580.23,663.98,-1916.25,-0.02171266720751953
+2020-2024,Thoubal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.11321387890625,2580.23,79.09,-2501.14,-0.02831637610875781
+2020-2024,Thoubal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.792153296875,2580.23,2580.23,0.0,0.0
+2020-2024,Thoubal,6,8,Water bodies,Wetland,Water bodies → Wetland,1.81184301171875,2580.23,3116.19,535.96,0.09710753805607814
+2020-2024,Thoubal,8,1,Wetland,Forestland,Wetland → Forestland,4.131066792968748,3116.19,1599.92,-1516.27,-0.6263812646174723
+2020-2024,Thoubal,8,2,Wetland,Cropland,Wetland → Cropland,0.05658431640625,3116.19,449.48,-2666.71,-0.015089396240371096
+2020-2024,Thoubal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,1.0751684804687502,3116.19,663.98,-2452.21,-0.2636538899490274
+2020-2024,Thoubal,8,8,Wetland,Wetland,Wetland → Wetland,0.39611303515624996,3116.19,3116.19,0.0,0.0
+2020-2024,Ukhrul,1,1,Forestland,Forestland,Forestland → Forestland,4064.7019447144285,1599.92,1599.92,0.0,0.0
+2020-2024,Ukhrul,1,2,Forestland,Cropland,Forestland → Cropland,0.8358607081648285,1599.92,449.48,-1150.44,-0.09616075931011453
+2020-2024,Ukhrul,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,57.86148537763479,1599.92,663.98,-935.94,-5.415487862434351
+2020-2024,Ukhrul,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,17.9741477644761,1599.92,79.09,-1520.8300000000002,-2.733562314464819
+2020-2024,Ukhrul,1,6,Forestland,Water bodies,Forestland → Water bodies,0.5674841524816177,1599.92,2580.23,980.31,0.055631038951925456
+2020-2024,Ukhrul,1,8,Forestland,Wetland,Forestland → Wetland,0.2875875562959559,1599.92,3116.19,1516.27,0.0436060383984869
+2020-2024,Ukhrul,2,1,Cropland,Forestland,Cropland → Forestland,27.67422712444852,449.48,1599.92,1150.44,3.183753785305056
+2020-2024,Ukhrul,2,2,Cropland,Cropland,Cropland → Cropland,3.262987517233456,449.48,449.48,0.0,0.0
+2020-2024,Ukhrul,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,14.873105263848034,449.48,663.98,214.5,0.3190281079095403
+2020-2024,Ukhrul,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,2.9138116371476723,449.48,79.09,-370.39,-0.10792466922831263
+2020-2024,Ukhrul,2,6,Cropland,Water bodies,Cropland → Water bodies,0.5503950850796568,449.48,2580.23,2130.75,0.11727543275334788
+2020-2024,Ukhrul,2,8,Cropland,Wetland,Cropland → Wetland,1.7719144875919115,449.48,3116.19,2666.71,0.4725182083206227
+2020-2024,Ukhrul,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,152.2556612422948,663.98,1599.92,935.94,14.25021635831134
+2020-2024,Ukhrul,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.45077266015624995,663.98,449.48,-214.5,-0.00966907356035156
+2020-2024,Ukhrul,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,52.112745674877424,663.98,663.98,0.0,0.0
+2020-2024,Ukhrul,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,3.54892430859375,663.98,79.09,-584.89,-0.20757303388533982
+2020-2024,Ukhrul,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.35190707023590684,663.98,2580.23,1916.25,0.06743419233395566
+2020-2024,Ukhrul,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.16897993359375,663.98,3116.19,2452.21,0.041437428295792965
+2020-2024,Ukhrul,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,5.00869525658701,79.09,1599.92,1520.8300000000002,0.7617374007075223
+2020-2024,Ukhrul,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,0.17455946481311274,79.09,449.48,370.39,0.006465508017212882
+2020-2024,Ukhrul,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,2.022705907567402,79.09,663.98,584.89,0.11830604582770976
+2020-2024,Ukhrul,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,6.9750100261029395,79.09,79.09,0.0,0.0
+2020-2024,Ukhrul,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.17789293423713234,79.09,2580.23,2501.14,0.04449351335378612
+2020-2024,Ukhrul,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,0.05626034375,79.09,3116.19,3037.1,0.0170868290003125
+2020-2024,Ukhrul,6,1,Water bodies,Forestland,Water bodies → Forestland,0.12429719114583333,2580.23,1599.92,-980.31,-0.012184977945217185
+2020-2024,Ukhrul,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.1180988834252451,2580.23,2580.23,0.0,0.0
+1990-2024,East Imphal,1,1,Forestland,Forestland,Forestland → Forestland,60.917755312009774,1599.92,1599.92,0.0,0.0
+1990-2024,East Imphal,1,2,Forestland,Cropland,Forestland → Cropland,0.05651464453125,1599.92,449.48,-1150.44,-0.006501670765453125
+1990-2024,East Imphal,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.10501732849264706,1599.92,79.09,-1520.8300000000002,-0.015971350369147243
+1990-2024,East Imphal,1,6,Forestland,Water bodies,Forestland → Water bodies,0.1915315191023284,1599.92,2580.23,980.31,0.018776026349120355
+1990-2024,East Imphal,2,1,Cropland,Forestland,Cropland → Forestland,75.80281066778491,449.48,1599.92,1150.44,8.720658550464647
+1990-2024,East Imphal,2,2,Cropland,Cropland,Cropland → Cropland,12.527703679595586,449.48,449.48,0.0,0.0
+1990-2024,East Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,11.875032931648285,449.48,663.98,214.5,0.2547194563838557
+1990-2024,East Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,10.909653242555148,449.48,79.09,-370.39,-0.4040826464510001
+1990-2024,East Imphal,2,6,Cropland,Water bodies,Cropland → Water bodies,0.7833022117953432,449.48,2580.23,2130.75,0.16690211877829275
+1990-2024,East Imphal,2,8,Cropland,Wetland,Cropland → Wetland,0.45160540624999995,449.48,3116.19,2666.71,0.12043006529009374
+1990-2024,East Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,19.58416699557291,663.98,1599.92,935.94,1.8329605257836512
+1990-2024,East Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.112982328125,663.98,663.98,0.0,0.0
+1990-2024,East Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.1130332890625,663.98,79.09,-584.89,-0.006611204043976563
+1990-2024,East Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,117.4387754002453,79.09,1599.92,1520.8300000000002,17.86044127919551
+1990-2024,East Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,74.85539200575988,79.09,449.48,370.39,2.77256886450134
+1990-2024,East Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,57.91685555405939,79.09,663.98,584.89,3.387498964501379
+1990-2024,East Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,91.53936666753988,79.09,79.09,0.0,0.0
+1990-2024,East Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.6945049630821076,79.09,2580.23,2501.14,0.42381941433631826
+1990-2024,East Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,8.298740968688723,79.09,3116.19,3037.1,2.520410619600452
+1990-2024,East Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,0.8148907769914214,2580.23,1599.92,-980.31,-0.07988455775924604
+1990-2024,East Imphal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.03237166675857843,2580.23,2580.23,0.0,0.0
+1990-2024,East Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,0.056459609375,2580.23,3116.19,535.96,0.0030260092240625004
+1990-2024,East Imphal,8,1,Wetland,Forestland,Wetland → Forestland,40.064095583149495,3116.19,1599.92,-1516.27,-6.074798620986209
+1990-2024,East Imphal,8,2,Wetland,Cropland,Wetland → Cropland,5.176301502420344,3116.19,449.48,-2666.71,-1.3803694979519356
+1990-2024,East Imphal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.11313586718749999,3116.19,663.98,-2452.21,-0.027743290487585934
+1990-2024,East Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,5.431360921829046,3116.19,79.09,-3037.1,-1.6495586255686994
+1990-2024,East Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,1.0958738946078432,3116.19,2580.23,-535.96,-0.05873445725540197
+1990-2024,West Imphal,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,0.017303311611519608,1599.92,663.98,-935.94,-0.001619486146968566
+1990-2024,West Imphal,1,8,Forestland,Wetland,Forestland → Wetland,0.16193701822916667,1599.92,3116.19,1516.27,0.02455402426303386
+1990-2024,West Imphal,2,1,Cropland,Forestland,Cropland → Forestland,11.512313111274509,449.48,1599.92,1150.44,1.3244225495734647
+1990-2024,West Imphal,2,2,Cropland,Cropland,Cropland → Cropland,1.6480135679534316,449.48,449.48,0.0,0.0
+1990-2024,West Imphal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,1.9281603576746318,449.48,663.98,214.5,0.04135903967212085
+1990-2024,West Imphal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,9.054507606648283,449.48,79.09,-370.39,-0.33536990724264576
+1990-2024,West Imphal,2,6,Cropland,Water bodies,Cropland → Water bodies,0.39523695703124995,449.48,2580.23,2130.75,0.08421511461943357
+1990-2024,West Imphal,2,8,Cropland,Wetland,Cropland → Wetland,1.8649107663602942,449.48,3116.19,2666.71,0.497317618976066
+1990-2024,West Imphal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,14.119508243719366,663.98,1599.92,935.94,1.3215012545626703
+1990-2024,West Imphal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.003316654641544118,663.98,663.98,0.0,0.0
+1990-2024,West Imphal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.0563770703125,663.98,79.09,-584.89,-0.0032974384655078126
+1990-2024,West Imphal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,81.7969228845434,79.09,1599.92,1520.8300000000002,12.439921423050016
+1990-2024,West Imphal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,130.24591371796907,79.09,449.48,370.39,4.824178398199856
+1990-2024,West Imphal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,20.873150898943,79.09,663.98,584.89,1.220849722928277
+1990-2024,West Imphal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,136.1301379301932,79.09,79.09,0.0,0.0
+1990-2024,West Imphal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,5.650339739874387,79.09,2580.23,2501.14,1.4132290736989424
+1990-2024,West Imphal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,44.50652365447327,79.09,3116.19,3037.1,13.517076299100076
+1990-2024,West Imphal,6,1,Water bodies,Forestland,Water bodies → Forestland,1.3552020437346817,2580.23,1599.92,-980.31,-0.13285181154935458
+1990-2024,West Imphal,6,2,Water bodies,Cropland,Water bodies → Cropland,0.05652662109375,2580.23,449.48,-2130.75,-0.012044409789550781
+1990-2024,West Imphal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.09339043581495099,2580.23,663.98,-1916.25,-0.017895942263039987
+1990-2024,West Imphal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.0565574921875,2580.23,79.09,-2501.14,-0.014145820600984377
+1990-2024,West Imphal,6,8,Water bodies,Wetland,Water bodies → Wetland,2.2638788873621323,2580.23,3116.19,535.96,0.12133485284706085
+1990-2024,West Imphal,8,1,Wetland,Forestland,Wetland → Forestland,9.55812879557292,3116.19,1599.92,-1516.27,-1.4492703948863348
+1990-2024,West Imphal,8,2,Wetland,Cropland,Wetland → Cropland,0.07274775628063726,3116.19,449.48,-2666.71,-0.01939971691511382
+1990-2024,West Imphal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,2.630128071384804,3116.19,663.98,-2452.21,-0.6449626357930531
+1990-2024,West Imphal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.05647865234375,3116.19,79.09,-3037.1,-0.01715313150332031
+1990-2024,West Imphal,8,6,Wetland,Water bodies,Wetland → Water bodies,0.39632021930147066,3116.19,2580.23,-535.96,-0.02124117847368162
+1990-2024,West Imphal,8,8,Wetland,Wetland,Wetland → Wetland,11.432292017248773,3116.19,3116.19,0.0,0.0
+1990-2024,Bishnupur,1,1,Forestland,Forestland,Forestland → Forestland,1.4240927078431374,1599.92,1599.92,0.0,0.0
+1990-2024,Bishnupur,1,2,Forestland,Cropland,Forestland → Cropland,3.6797621523437494,1599.92,449.48,-1150.44,-0.42333455705423434
+1990-2024,Bishnupur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,1.7179537856158091,1599.92,663.98,-935.94,-0.16079016661092604
+1990-2024,Bishnupur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.5675461236213235,1599.92,79.09,-1520.8300000000002,-0.08631411711870175
+1990-2024,Bishnupur,1,6,Forestland,Water bodies,Forestland → Water bodies,0.0565684296875,1599.92,2580.23,980.31,0.0055454597306953115
+1990-2024,Bishnupur,1,8,Forestland,Wetland,Forestland → Wetland,0.23421937239583335,1599.92,3116.19,1516.27,0.035513980778263024
+1990-2024,Bishnupur,2,1,Cropland,Forestland,Cropland → Forestland,17.370854500413603,449.48,1599.92,1150.44,1.998412585145583
+1990-2024,Bishnupur,2,2,Cropland,Cropland,Cropland → Cropland,11.466428784482229,449.48,449.48,0.0,0.0
+1990-2024,Bishnupur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,6.418174519010417,449.48,663.98,214.5,0.13766984343277347
+1990-2024,Bishnupur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,9.544825408195468,449.48,79.09,-370.39,-0.35353078829415197
+1990-2024,Bishnupur,2,6,Cropland,Water bodies,Cropland → Water bodies,0.11331985156249999,449.48,2580.23,2130.75,0.024145627371679686
+1990-2024,Bishnupur,2,8,Cropland,Wetland,Cropland → Wetland,1.5832780377297795,449.48,3116.19,2666.71,0.42221433759943805
+1990-2024,Bishnupur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,0.3810340192555147,663.98,1599.92,935.94,0.03566249799820065
+1990-2024,Bishnupur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,39.69608097691483,79.09,1599.92,1520.8300000000002,6.037099083212138
+1990-2024,Bishnupur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,77.8621880742648,79.09,449.48,370.39,2.8839375840826937
+1990-2024,Bishnupur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,14.331220881341917,79.09,663.98,584.89,0.8382187781288073
+1990-2024,Bishnupur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,60.28597139721203,79.09,79.09,0.0,0.0
+1990-2024,Bishnupur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,5.137777339231005,79.09,2580.23,2501.14,1.2850300414244238
+1990-2024,Bishnupur,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,49.76481883097426,79.09,3116.19,3037.1,15.11407312715519
+1990-2024,Bishnupur,6,1,Water bodies,Forestland,Water bodies → Forestland,4.7835421886642155,2580.23,1599.92,-980.31,-0.4689354242969417
+1990-2024,Bishnupur,6,2,Water bodies,Cropland,Water bodies → Cropland,0.8493439375,2580.23,449.48,-2130.75,-0.1809739594828125
+1990-2024,Bishnupur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,3.8686007555912987,2580.23,663.98,-1916.25,-0.7413206197901827
+1990-2024,Bishnupur,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.965942452588848,2580.23,79.09,-2501.14,-0.2415957305868071
+1990-2024,Bishnupur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,33.50703746874993,2580.23,2580.23,0.0,0.0
+1990-2024,Bishnupur,6,8,Water bodies,Wetland,Water bodies → Wetland,32.65051528725486,2580.23,3116.19,535.96,1.7499370173357118
+1990-2024,Bishnupur,8,1,Wetland,Forestland,Wetland → Forestland,26.603972818428332,3116.19,1599.92,-1516.27,-4.033880586539833
+1990-2024,Bishnupur,8,2,Wetland,Cropland,Wetland → Cropland,5.3149690186427705,3116.19,449.48,-2666.71,-1.4173481031704864
+1990-2024,Bishnupur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,6.7074965244791676,3116.19,663.98,-2452.21,-1.644819005229306
+1990-2024,Bishnupur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,6.0577376601562545,3116.19,79.09,-3037.1,-1.8397955047660561
+1990-2024,Bishnupur,8,6,Wetland,Water bodies,Wetland → Water bodies,7.47099068204657,3116.19,2580.23,-535.96,-0.400415216594968
+1990-2024,Bishnupur,8,8,Wetland,Wetland,Wetland → Wetland,34.63404064583335,3116.19,3116.19,0.0,0.0
+1990-2024,Chandel,1,1,Forestland,Forestland,Forestland → Forestland,873.0664715096984,1599.92,1599.92,0.0,0.0
+1990-2024,Chandel,1,2,Forestland,Cropland,Forestland → Cropland,0.7375781015624999,1599.92,449.48,-1150.44,-0.08485393511615624
+1990-2024,Chandel,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,4.657102453125001,1599.92,663.98,-935.94,-0.43587684699778134
+1990-2024,Chandel,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.11342978906250001,1599.92,79.09,-1520.8300000000002,-0.01725074260999219
+1990-2024,Chandel,1,6,Forestland,Water bodies,Forestland → Water bodies,0.0568510234375,1599.92,2580.23,980.31,0.005573162678601563
+1990-2024,Chandel,2,1,Cropland,Forestland,Cropland → Forestland,222.05177183439008,449.48,1599.92,1150.44,25.545724038915573
+1990-2024,Chandel,2,2,Cropland,Cropland,Cropland → Cropland,7.32495408939951,449.48,449.48,0.0,0.0
+1990-2024,Chandel,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,8.9711614390625,449.48,663.98,214.5,0.19243141286789064
+1990-2024,Chandel,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,14.72878737780331,449.48,79.09,-370.39,-0.5455395556864567
+1990-2024,Chandel,2,6,Cropland,Water bodies,Cropland → Water bodies,0.6985616822457108,449.48,2580.23,2130.75,0.14884603044450484
+1990-2024,Chandel,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1522.6834094333517,663.98,1599.92,935.94,142.51403102250512
+1990-2024,Chandel,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.5956273834558823,663.98,449.48,-214.5,-0.03422620737512867
+1990-2024,Chandel,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,17.708535426685046,663.98,663.98,0.0,0.0
+1990-2024,Chandel,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,2.143720684620098,663.98,79.09,-584.89,-0.1253840791227449
+1990-2024,Chandel,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.0158109810814951,663.98,2580.23,1916.25,0.003029779249741499
+1990-2024,Chandel,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,400.67857843625904,79.09,1599.92,1520.8300000000002,60.93640024432159
+1990-2024,Chandel,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,6.999615500903799,79.09,449.48,370.39,0.2592587585379758
+1990-2024,Chandel,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,30.244969336550238,79.09,663.98,584.89,1.7689980115254869
+1990-2024,Chandel,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,9.488212883976715,79.09,79.09,0.0,0.0
+1990-2024,Chandel,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,0.5060282380055148,79.09,2580.23,2501.14,0.12656474672051132
+1990-2024,Chandel,6,1,Water bodies,Forestland,Water bodies → Forestland,23.844460044561888,2580.23,1599.92,-980.31,-2.3374962626284463
+1990-2024,Chandel,8,1,Wetland,Forestland,Wetland → Forestland,46.226450000658694,3116.19,1599.92,-1516.27,-7.009177934249876
+1990-2024,Chandel,8,2,Wetland,Cropland,Wetland → Cropland,0.17057040625,3116.19,449.48,-2666.71,-0.04548618080509375
+1990-2024,Chandel,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.16617590225183823,3116.19,663.98,-2452.21,-0.040749820926098024
+1990-2024,Chandel,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.5989186916360294,3116.19,79.09,-3037.1,-0.1818975958367785
+1990-2024,Chandel,8,6,Wetland,Water bodies,Wetland → Water bodies,0.0472021474877451,3116.19,2580.23,-535.96,-0.002529846296753187
+1990-2024,Churachandpur,1,1,Forestland,Forestland,Forestland → Forestland,1775.6217757370132,1599.92,1599.92,0.0,0.0
+1990-2024,Churachandpur,1,2,Forestland,Cropland,Forestland → Cropland,0.73698113671875,1599.92,449.48,-1150.44,-0.08478525789267187
+1990-2024,Churachandpur,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,2.843879591253063,1599.92,663.98,-935.94,-0.2661700664637392
+1990-2024,Churachandpur,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.6785978766084558,1599.92,79.09,-1520.8300000000002,-0.1032032008682438
+1990-2024,Churachandpur,1,6,Forestland,Water bodies,Forestland → Water bodies,3.771641681663603,1599.92,2580.23,980.31,0.3697378056951647
+1990-2024,Churachandpur,2,1,Cropland,Forestland,Cropland → Forestland,261.94745063696433,449.48,1599.92,1150.44,30.135482511078926
+1990-2024,Churachandpur,2,2,Cropland,Cropland,Cropland → Cropland,9.156748479503676,449.48,449.48,0.0,0.0
+1990-2024,Churachandpur,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,14.216277904626223,449.48,663.98,214.5,0.30493916105423247
+1990-2024,Churachandpur,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,24.281857761060056,449.48,79.09,-370.39,-0.8993757296119033
+1990-2024,Churachandpur,2,6,Cropland,Water bodies,Cropland → Water bodies,6.442317663342522,449.48,2580.23,2130.75,1.3726968361167078
+1990-2024,Churachandpur,2,8,Cropland,Wetland,Cropland → Wetland,0.021118337009803922,449.48,3116.19,2666.71,0.005631648048741422
+1990-2024,Churachandpur,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,2070.669837498374,663.98,1599.92,935.94,193.8022727708228
+1990-2024,Churachandpur,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.4135081477941178,663.98,449.48,-214.5,-0.03031974977018383
+1990-2024,Churachandpur,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,12.854830366360293,663.98,663.98,0.0,0.0
+1990-2024,Churachandpur,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,3.3461394570312497,663.98,79.09,-584.89,-0.19571235070230075
+1990-2024,Churachandpur,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.24718450435049022,663.98,2580.23,1916.25,0.04736673064616269
+1990-2024,Churachandpur,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,396.1923225711091,79.09,1599.92,1520.8300000000002,60.254116993581995
+1990-2024,Churachandpur,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,6.873545937637868,79.09,449.48,370.39,0.254589267984169
+1990-2024,Churachandpur,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,13.116983178615197,79.09,663.98,584.89,0.7671992291340243
+1990-2024,Churachandpur,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,25.970884154258588,79.09,79.09,0.0,0.0
+1990-2024,Churachandpur,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,5.502160736488971,79.09,2580.23,2501.14,1.3761674304462024
+1990-2024,Churachandpur,6,1,Water bodies,Forestland,Water bodies → Forestland,16.973825696216302,2580.23,1599.92,-980.31,-1.66396110682578
+1990-2024,Churachandpur,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.05663480859375,2580.23,663.98,-1916.25,-0.010852645196777345
+1990-2024,Churachandpur,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.7355859720128677,2580.23,2580.23,0.0,0.0
+1990-2024,Churachandpur,8,1,Wetland,Forestland,Wetland → Forestland,85.79704697705269,3116.19,1599.92,-1516.27,-13.009148841989568
+1990-2024,Churachandpur,8,2,Wetland,Cropland,Wetland → Cropland,0.824366434666054,3116.19,449.48,-2666.71,-0.2198346214988313
+1990-2024,Churachandpur,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.79421469140625,3116.19,663.98,-2452.21,-0.19475812084133204
+1990-2024,Churachandpur,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.5450829327205883,3116.19,79.09,-3037.1,-0.16554713749656985
+1990-2024,Churachandpur,8,6,Wetland,Water bodies,Wetland → Water bodies,1.0356654059436274,3116.19,2580.23,-535.96,-0.05550752309695466
+1990-2024,Senapati,1,1,Forestland,Forestland,Forestland → Forestland,451.4303026789983,1599.92,1599.92,0.0,0.0
+1990-2024,Senapati,1,2,Forestland,Cropland,Forestland → Cropland,0.22532090625,1599.92,449.48,-1150.44,-0.025921818338625002
+1990-2024,Senapati,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,6.33489032745098,1599.92,663.98,-935.94,-0.5929077253074472
+1990-2024,Senapati,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.28158039453125,1599.92,79.09,-1520.8300000000002,-0.042823591141496094
+1990-2024,Senapati,1,8,Forestland,Wetland,Forestland → Wetland,0.05623379296875,1599.92,3116.19,1516.27,0.008526561326472656
+1990-2024,Senapati,2,1,Cropland,Forestland,Cropland → Forestland,178.95971297345272,449.48,1599.92,1150.44,20.588241219317897
+1990-2024,Senapati,2,2,Cropland,Cropland,Cropland → Cropland,8.67292588426777,449.48,449.48,0.0,0.0
+1990-2024,Senapati,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,19.523978865808825,449.48,663.98,214.5,0.4187893466715992
+1990-2024,Senapati,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,17.118690268367033,449.48,79.09,-370.39,-0.6340591688500464
+1990-2024,Senapati,2,6,Cropland,Water bodies,Cropland → Water bodies,3.216552364246324,449.48,2580.23,2130.75,0.6853668950117855
+1990-2024,Senapati,2,8,Cropland,Wetland,Cropland → Wetland,0.0565216328125,449.48,3116.19,2666.71,0.015072680343742187
+1990-2024,Senapati,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1576.8246331422492,663.98,1599.92,935.94,147.58132471431568
+1990-2024,Senapati,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,1.125340719653799,663.98,449.48,-214.5,-0.02413855843657399
+1990-2024,Senapati,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,31.05640577719056,663.98,663.98,0.0,0.0
+1990-2024,Senapati,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,11.56685458982843,663.98,79.09,-584.89,-0.6765337581044751
+1990-2024,Senapati,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.05620206640625,663.98,2580.23,1916.25,0.010769720975097657
+1990-2024,Senapati,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,975.3839371055593,79.09,1599.92,1520.8300000000002,148.3393153068248
+1990-2024,Senapati,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,18.916104774954047,79.09,449.48,370.39,0.700633604759523
+1990-2024,Senapati,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,100.65477021988357,79.09,663.98,584.89,5.88719685539077
+1990-2024,Senapati,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,52.92831761818321,79.09,79.09,0.0,0.0
+1990-2024,Senapati,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,7.033581978952205,79.09,2580.23,2501.14,1.7591973230836517
+1990-2024,Senapati,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,1.2194061972120096,79.09,3116.19,3037.1,0.37034585615525945
+1990-2024,Senapati,6,1,Water bodies,Forestland,Water bodies → Forestland,13.690799482460168,2580.23,1599.92,-980.31,-1.3421227640650526
+1990-2024,Senapati,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.112760203125,2580.23,663.98,-1916.25,-0.021607673923828126
+1990-2024,Senapati,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.05618565625,2580.23,2580.23,0.0,0.0
+1990-2024,Senapati,8,1,Wetland,Forestland,Wetland → Forestland,0.9546584065563726,3116.19,1599.92,-1516.27,-0.1447519902109231
+1990-2024,Tamenglong,1,1,Forestland,Forestland,Forestland → Forestland,2390.1212125404704,1599.92,1599.92,0.0,0.0
+1990-2024,Tamenglong,1,2,Forestland,Cropland,Forestland → Cropland,1.0713254257812501,1599.92,449.48,-1150.44,-0.12324956228357814
+1990-2024,Tamenglong,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,5.789362538235294,1599.92,663.98,-935.94,-0.5418495974035942
+1990-2024,Tamenglong,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,4.420259846813725,1599.92,79.09,-1520.8300000000002,-0.6722463782829717
+1990-2024,Tamenglong,1,6,Forestland,Water bodies,Forestland → Water bodies,3.309346817693015,1599.92,2580.23,980.31,0.32441857788526396
+1990-2024,Tamenglong,2,1,Cropland,Forestland,Cropland → Forestland,47.802724958118866,449.48,1599.92,1150.44,5.499416690081827
+1990-2024,Tamenglong,2,2,Cropland,Cropland,Cropland → Cropland,1.1360271142463236,449.48,449.48,0.0,0.0
+1990-2024,Tamenglong,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,2.4272108451593137,449.48,663.98,214.5,0.052063672628667276
+1990-2024,Tamenglong,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,2.5812029221507347,449.48,79.09,-370.39,-0.09560517503354105
+1990-2024,Tamenglong,2,6,Cropland,Water bodies,Cropland → Water bodies,1.3351025620557597,449.48,2580.23,2130.75,0.284476978410031
+1990-2024,Tamenglong,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,1416.4116406930318,663.98,1599.92,935.94,132.56763109902363
+1990-2024,Tamenglong,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,2.4232886231924016,663.98,449.48,-214.5,-0.05197954096747701
+1990-2024,Tamenglong,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,13.40754558950674,663.98,663.98,0.0,0.0
+1990-2024,Tamenglong,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,15.46945152109375,663.98,79.09,-584.89,-0.9047927500172525
+1990-2024,Tamenglong,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.24583657078737747,663.98,2580.23,1916.25,0.04710843287713121
+1990-2024,Tamenglong,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,167.81427676694247,79.09,1599.92,1520.8300000000002,25.52169865354691
+1990-2024,Tamenglong,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,3.8798194775428927,79.09,449.48,370.39,0.1437046336287112
+1990-2024,Tamenglong,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,5.899252682904411,79.09,663.98,584.89,0.3450413901703961
+1990-2024,Tamenglong,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,4.807298090150122,79.09,79.09,0.0,0.0
+1990-2024,Tamenglong,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,2.7388242970435046,79.09,2580.23,2501.14,0.6850183002307391
+1990-2024,Tamenglong,6,1,Water bodies,Forestland,Water bodies → Forestland,77.39193445128676,2580.23,1599.92,-980.31,-7.586808726194092
+1990-2024,Tamenglong,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.5187927754901961,2580.23,2580.23,0.0,0.0
+1990-2024,Tamenglong,8,1,Wetland,Forestland,Wetland → Forestland,21.18026446706496,3116.19,1599.92,-1516.27,-3.2114999603476586
+1990-2024,Tamenglong,8,2,Wetland,Cropland,Wetland → Cropland,0.73432033203125,3116.19,449.48,-2666.71,-0.19582193726310548
+1990-2024,Tamenglong,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.28210583984375004,3116.19,663.98,-2452.21,-0.06917827615232422
+1990-2024,Tamenglong,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,1.92191419921875,3116.19,79.09,-3037.1,-0.5837045614447265
+1990-2024,Tamenglong,8,6,Wetland,Water bodies,Wetland → Water bodies,0.6957026763327205,3116.19,2580.23,-535.96,-0.03728688064072849
+1990-2024,Thoubal,2,1,Cropland,Forestland,Cropland → Forestland,62.077925514675165,449.48,1599.92,1150.44,7.141692862910289
+1990-2024,Thoubal,2,2,Cropland,Cropland,Cropland → Cropland,31.357944025490212,449.48,449.48,0.0,0.0
+1990-2024,Thoubal,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,15.506073270159314,449.48,663.98,214.5,0.33260527164491727
+1990-2024,Thoubal,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,15.47982184240196,449.48,79.09,-370.39,-0.5733571212207261
+1990-2024,Thoubal,2,6,Cropland,Water bodies,Cropland → Water bodies,2.154360277083333,449.48,2580.23,2130.75,0.4590403160395312
+1990-2024,Thoubal,2,8,Cropland,Wetland,Cropland → Wetland,22.45874755606618,449.48,3116.19,2666.71,5.9890966695237235
+1990-2024,Thoubal,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,5.658819720373774,663.98,1599.92,935.94,0.529631572908663
+1990-2024,Thoubal,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,0.05657041796875,663.98,663.98,0.0,0.0
+1990-2024,Thoubal,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,0.12416158881740197,663.98,79.09,-584.89,-0.007262087168341023
+1990-2024,Thoubal,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,140.02916503183195,79.09,1599.92,1520.8300000000002,21.2960555055361
+1990-2024,Thoubal,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,115.56129729183492,79.09,449.48,370.39,4.280274890392274
+1990-2024,Thoubal,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,46.71232796741734,79.09,663.98,584.89,2.732157350486273
+1990-2024,Thoubal,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,114.09682625571375,79.09,79.09,0.0,0.0
+1990-2024,Thoubal,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,8.292714780116423,79.09,2580.23,2501.14,2.0741240645140393
+1990-2024,Thoubal,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,64.5552775989889,79.09,3116.19,3037.1,19.60608335958892
+1990-2024,Thoubal,6,1,Water bodies,Forestland,Water bodies → Forestland,3.2844574383731606,2580.23,1599.92,-980.31,-0.32197864714115926
+1990-2024,Thoubal,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,1.2461020546875,2580.23,663.98,-1916.25,-0.23878430622949218
+1990-2024,Thoubal,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.052870216145833336,2580.23,79.09,-2501.14,-0.013223581241098958
+1990-2024,Thoubal,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.45277394921875,2580.23,2580.23,0.0,0.0
+1990-2024,Thoubal,6,8,Water bodies,Wetland,Water bodies → Wetland,5.442224214950977,2580.23,3116.19,535.96,0.2916814490245126
+1990-2024,Thoubal,8,1,Wetland,Forestland,Wetland → Forestland,14.381073,3116.19,1599.92,-1516.27,-2.180558955771
+1990-2024,Thoubal,8,2,Wetland,Cropland,Wetland → Cropland,2.424804075398284,3116.19,449.48,-2666.71,-0.6466249275905358
+1990-2024,Thoubal,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,8.265717144531255,3116.19,663.98,-2452.21,-2.026927423899099
+1990-2024,Thoubal,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,1.1886680273437498,3116.19,79.09,-3037.1,-0.3610103665845702
+1990-2024,Thoubal,8,6,Wetland,Water bodies,Wetland → Water bodies,2.26409875,3116.19,2580.23,-535.96,-0.121346636605
+1990-2024,Thoubal,8,8,Wetland,Wetland,Wetland → Wetland,30.848947092003705,3116.19,3116.19,0.0,0.0
+1990-2024,Ukhrul,1,1,Forestland,Forestland,Forestland → Forestland,1135.4289349020423,1599.92,1599.92,0.0,0.0
+1990-2024,Ukhrul,1,2,Forestland,Cropland,Forestland → Cropland,0.05633761328125,1599.92,449.48,-1150.44,-0.006481304382328125
+1990-2024,Ukhrul,1,4,Forestland,Grassland/Shrubland,Forestland → Grassland/Shrubland,2.435120989920343,1599.92,663.98,-935.94,-0.2279127139306046
+1990-2024,Ukhrul,1,5,Forestland,Open/Barren/Built-up,Forestland → Open/Barren/Built-up,0.43639944166666667,1599.92,79.09,-1520.8300000000002,-0.06636893628699167
+1990-2024,Ukhrul,2,1,Cropland,Forestland,Cropland → Forestland,100.61195658065259,449.48,1599.92,1150.44,11.574801932864597
+1990-2024,Ukhrul,2,2,Cropland,Cropland,Cropland → Cropland,0.7237215168658089,449.48,449.48,0.0,0.0
+1990-2024,Ukhrul,2,4,Cropland,Grassland/Shrubland,Cropland → Grassland/Shrubland,5.242203995572917,449.48,663.98,214.5,0.1124452757050391
+1990-2024,Ukhrul,2,5,Cropland,Open/Barren/Built-up,Cropland → Open/Barren/Built-up,3.6061922539062516,449.48,79.09,-370.39,-0.13356975489243364
+1990-2024,Ukhrul,2,6,Cropland,Water bodies,Cropland → Water bodies,0.04383178042279412,449.48,2580.23,2130.75,0.009339456613586858
+1990-2024,Ukhrul,2,8,Cropland,Wetland,Cropland → Wetland,0.112626296875,449.48,3116.19,2666.71,0.030034167213953127
+1990-2024,Ukhrul,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,2091.746004498332,663.98,1599.92,935.94,195.7748755450169
+1990-2024,Ukhrul,4,2,Grassland/Shrubland,Cropland,Grassland/Shrubland → Cropland,0.50760331640625,663.98,449.48,-214.5,-0.01088809113691406
+1990-2024,Ukhrul,4,4,Grassland/Shrubland,Grassland/Shrubland,Grassland/Shrubland → Grassland/Shrubland,31.79658160462622,663.98,663.98,0.0,0.0
+1990-2024,Ukhrul,4,5,Grassland/Shrubland,Open/Barren/Built-up,Grassland/Shrubland → Open/Barren/Built-up,11.670694816406249,663.98,79.09,-584.89,-0.682607269116785
+1990-2024,Ukhrul,4,6,Grassland/Shrubland,Water bodies,Grassland/Shrubland → Water bodies,0.11248223437499999,663.98,2580.23,1916.25,0.02155440816210937
+1990-2024,Ukhrul,4,8,Grassland/Shrubland,Wetland,Grassland/Shrubland → Wetland,0.05636696484375,663.98,3116.19,2452.21,0.013822363485949219
+1990-2024,Ukhrul,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,828.053205626746,79.09,1599.92,1520.8300000000002,125.93281567133243
+1990-2024,Ukhrul,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,3.394838966191789,79.09,449.48,370.39,0.12574144046877767
+1990-2024,Ukhrul,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,86.80429336655943,79.09,663.98,584.89,5.0770963147166945
+1990-2024,Ukhrul,5,5,Open/Barren/Built-up,Open/Barren/Built-up,Open/Barren/Built-up → Open/Barren/Built-up,15.394888971476712,79.09,79.09,0.0,0.0
+1990-2024,Ukhrul,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,1.4940555975643381,79.09,2580.23,2501.14,0.3736842217292068
+1990-2024,Ukhrul,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,2.078976519071691,79.09,3116.19,3037.1,0.6314059586072632
+1990-2024,Ukhrul,6,1,Water bodies,Forestland,Water bodies → Forestland,64.39870381960786,2580.23,1599.92,-980.31,-6.313069334139978
+1990-2024,Ukhrul,6,4,Water bodies,Grassland/Shrubland,Water bodies → Grassland/Shrubland,0.11299198046875,2580.23,663.98,-1916.25,-0.02165208825732422
+1990-2024,Ukhrul,6,5,Water bodies,Open/Barren/Built-up,Water bodies → Open/Barren/Built-up,0.0565435625,2580.23,79.09,-2501.14,-0.014142336591125
+1990-2024,Ukhrul,6,6,Water bodies,Water bodies,Water bodies → Water bodies,0.0562194765625,2580.23,2580.23,0.0,0.0
+1990-2024,Ukhrul,8,1,Wetland,Forestland,Wetland → Forestland,28.246420544102335,3116.19,1599.92,-1516.27,-4.2829200078406044
+1990-2024,Ukhrul,8,2,Wetland,Cropland,Wetland → Cropland,0.04167893762254902,3116.19,449.48,-2666.71,-0.01111456397474277
+1990-2024,Ukhrul,8,4,Wetland,Grassland/Shrubland,Wetland → Grassland/Shrubland,0.4559503549019608,3116.19,663.98,-2452.21,-0.11180860197941374
+1990-2024,Ukhrul,8,5,Wetland,Open/Barren/Built-up,Wetland → Open/Barren/Built-up,0.24717469036458334,3116.19,79.09,-3037.1,-0.0750694252106276
+1990-2024,Ukhrul,8,6,Wetland,Water bodies,Wetland → Water bodies,0.05610948046875,3116.19,2580.23,-535.96,-0.003007243715203125
+1990-2024,Ukhrul,8,8,Wetland,Wetland,Wetland → Wetland,0.03677254044117647,3116.19,3116.19,0.0,0.0

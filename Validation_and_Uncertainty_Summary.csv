@@ -1,0 +1,8 @@
+Validation_or_uncertainty_component,Purpose,Output_file
+RF holdout accuracy assessment,Quantifies classification performance against ESA-derived reference samples,Validation/RF_Accuracy_Summary.csv; Validation/RF_Confusion_Matrix.csv
+RF variable importance,Identifies predictor variables contributing to RF classification,Validation/RF_Variable_Importance.csv
+ESA 2020 vs Dynamic World 2020 agreement,Checks consistency between independent contemporary land-cover products,Validation/ESA2020_DW2020_Agreement.csv
+Visual validation of historical LULC map,Compares Landsat FCC imagery and classified maps for representative sites,Figures/Figure2_Visual_Validation/
+ESV coefficient sensitivity analysis,Tests robustness of ESV estimates to coefficient uncertainty,Validation/ESV_Coefficient_Sensitivity_CES.csv
+Landscape stability/persistence analysis,Checks temporal plausibility and persistence of major LULC classes,Validation/Landscape_Class_Stability_1990_2024.csv
+Transition-to-ESV impact analysis,Links specific land-cover transitions to ESV gains and losses,Tables/Transition_ESV_Impact_StateLevel_All_Periods.csv

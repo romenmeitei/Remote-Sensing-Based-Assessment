@@ -1,0 +1,2 @@
+Overall_Accuracy,Kappa,Overall_Accuracy_percent,Training_samples,Testing_samples,Classifier,Number_of_classes_in_clean_matrix,Note
+0.7416666666666667,0.6985983201447593,74.16666666666667,2420,1080,ee.Classifier.smileRandomForest,7,Full Earth Engine error matrix includes unused class 0 and mangrove/not-applicable class 7; clean matrix excludes these empty classes.

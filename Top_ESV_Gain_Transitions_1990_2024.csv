@@ -1,0 +1,9 @@
+period,from_code,to_code,from_class,to_class,transition,coeff_from_USD_ha_yr,coeff_to_USD_ha_yr,delta_coeff_USD_ha_yr,area_km2,ESV_impact_million_USD_yr
+1990-2024,4,1,Grassland/Shrubland,Forestland,Grassland/Shrubland → Forestland,663.98,1599.92,935.94,8718.07905424426,815.9598910029373
+1990-2024,5,1,Open/Barren/Built-up,Forestland,Open/Barren/Built-up → Forestland,79.09,1599.92,1520.8300000000002,3147.0832648001515,478.61786416060147
+1990-2024,2,1,Cropland,Forestland,Cropland → Forestland,449.48,1599.92,1150.44,978.1375207777268,112.5288529403528
+1990-2024,5,8,Open/Barren/Built-up,Wetland,Open/Barren/Built-up → Wetland,79.09,3116.19,3037.1,170.42374376940884,51.75939522020716
+1990-2024,5,4,Open/Barren/Built-up,Grassland/Shrubland,Open/Barren/Built-up → Grassland/Shrubland,79.09,663.98,584.89,376.5538240862745,22.024256616982107
+1990-2024,5,2,Open/Barren/Built-up,Cropland,Open/Barren/Built-up → Cropland,79.09,449.48,370.39,438.58871574705904,16.24488744255532
+1990-2024,5,6,Open/Barren/Built-up,Water bodies,Open/Barren/Built-up → Water bodies,79.09,2580.23,2501.14,38.049987670358455,9.516834616184035
+1990-2024,2,8,Cropland,Wetland,Cropland → Wetland,449.48,3116.19,2666.71,26.548808033103555,7.0797971869957586

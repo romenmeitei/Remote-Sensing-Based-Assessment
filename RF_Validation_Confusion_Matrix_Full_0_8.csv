@@ -1,0 +1,10 @@
+,Classified_No class / unused,Classified_Forestland,Classified_Cropland,Classified_Urban built-up,Classified_Grassland/Shrubland,Classified_Fallow/Barren,Classified_Water bodies,Classified_Mangrove/Not applicable,Classified_Wetland
+Reference_No class / unused,0,0,0,0,0,0,0,0,0
+Reference_Forestland,0,130,0,0,17,0,0,0,0
+Reference_Cropland,0,0,81,25,11,24,2,0,14
+Reference_Urban built-up,0,0,14,106,3,20,0,0,2
+Reference_Grassland/Shrubland,0,22,7,2,119,7,1,0,2
+Reference_Fallow/Barren,0,1,21,26,11,78,6,0,8
+Reference_Water bodies,0,0,0,0,0,12,149,0,5
+Reference_Mangrove/Not applicable,0,0,0,0,0,0,0,0,0
+Reference_Wetland,0,0,4,1,0,6,5,0,138
